@@ -1,0 +1,15 @@
+{
+  "mappedTo": "urn:iof:schema:time#created#provenance",
+  "definitions": [
+    {
+      "source": "W3C PROV-O (Provenance Ontology)",
+      "context": "Data Lineage / Audit Trails",
+      "rawField": "prov:generatedAtTime",
+      "aliases": [
+        "LogCreationTime",
+        "EventTimestamp",
+        "GenerationTime"
+      ]
+    }
+  ]
+}

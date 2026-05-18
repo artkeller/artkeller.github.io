@@ -1,0 +1,366 @@
+{
+  "mappedTo": "urn:iof:schema:identity",
+  "definitions": [
+    {
+      "source": "http://hl7.org/fhir",
+      "context": "domains[health] / countries[*]",
+      "rawField": "fhir:Organization.name",
+      "aliases": [
+        "provider",
+        "legalName",
+        "issuer",
+        "owner",
+        "corporate_entity",
+        "Organization"
+      ]
+    },
+    {
+      "source": "http://www.openactive.io/ns",
+      "context": "domains[sports,events] / regions[*]",
+      "rawField": "oa:Organiser",
+      "aliases": [
+        "provider",
+        "legalName",
+        "issuer",
+        "corporate_entity",
+        "Organization"
+      ]
+    },
+    {
+      "source": "http://www.w3.org/ns/prov",
+      "context": "domains[infrastructure] / nodes[*]",
+      "rawField": "wasAttributedTo",
+      "aliases": [
+        "provider",
+        "issuer",
+        "owner",
+        "Agent",
+        "Organization"
+      ]
+    },
+    {
+      "source": "http://www.w3.org/ns/ssn/",
+      "context": "domains[IoT,sensor] / regions[*]",
+      "rawField": "ssn:deployedSystem",
+      "aliases": [
+        "provider",
+        "legalName",
+        "issuer",
+        "corporate_entity",
+        "Organization"
+      ]
+    },
+    {
+      "source": "http://xmlns.com/foaf/0.1/",
+      "context": "countries[*] / regions[G7]",
+      "rawField": "name",
+      "aliases": [
+        "legalName",
+        "corporate_entity",
+        "Organization",
+        "owner"
+      ]
+    },
+    {
+      "source": "https://cidoc-crm.org/",
+      "context": "domains[museums,heritage] / regions[*]",
+      "rawField": "crm:P1_is_identified_by",
+      "aliases": [
+        "provider",
+        "legalName",
+        "issuer",
+        "corporate_entity",
+        "Organization"
+      ]
+    },
+    {
+      "source": "https://json-ld.org",
+      "context": "countries[*] / domains[semantic-web]",
+      "rawField": "id",
+      "aliases": [
+        "corporate_entity",
+        "owner"
+      ]
+    },
+    {
+      "source": "https://registry.identifiers.org/registry/gleif",
+      "context": "domains[finance] / countries[*]",
+      "rawField": "gleif:LegalName",
+      "aliases": [
+        "provider",
+        "legalName",
+        "issuer",
+        "owner",
+        "corporate_entity",
+        "Organization"
+      ]
+    },
+    {
+      "source": "https://schema.org",
+      "context": "countries[*] / regions[G7] | domains[commerce]/nodes[schema:Organization] | countries[*] / regions[G7] / domains[*] | countries[*] / regions[G7,EU] | countries[*] / regions[*] | domains[legal, corporate] / nodes[*]",
+      "rawField": "legalName",
+      "aliases": [
+        "provider",
+        "issuer",
+        "owner",
+        "corporate_entity",
+        "Organization"
+      ]
+    },
+    {
+      "source": "https://schema.org",
+      "context": "domains[legal, corporate] / nodes[*]",
+      "rawField": "owner",
+      "aliases": []
+    },
+    {
+      "source": "https://schema.org",
+      "context": "domains[legal, corporate] / nodes[*] | domains[legal] / regions[EU]",
+      "rawField": "provider",
+      "aliases": [
+        "legalName",
+        "issuer",
+        "owner",
+        "corporate_entity",
+        "Organization"
+      ]
+    },
+    {
+      "source": "https://spec.openapis.org/oas/v3.1",
+      "context": "domains[API] / countries[*]",
+      "rawField": "openapi:info.title",
+      "aliases": [
+        "provider",
+        "legalName",
+        "issuer",
+        "corporate_entity",
+        "Organization"
+      ]
+    },
+    {
+      "source": "https://www.dataprotection.gov.cy",
+      "context": "regions[EU] / domains[data-protection]",
+      "rawField": "supervisoryAuthority",
+      "aliases": [
+        "issuer",
+        "provider"
+      ]
+    },
+    {
+      "source": "https://www.gaia-x.eu/",
+      "context": "domains[cloud,sovereignty] / regions[EU]",
+      "rawField": "gaiax:participant.name",
+      "aliases": [
+        "provider",
+        "legalName",
+        "issuer",
+        "owner",
+        "corporate_entity",
+        "Organization"
+      ]
+    },
+    {
+      "source": "https://www.goodrelations.org/",
+      "context": "domains[commerce] / regions[*]",
+      "rawField": "gr:hasEAN_UCC-13",
+      "aliases": [
+        "provider",
+        "legalName",
+        "issuer",
+        "corporate_entity",
+        "Organization"
+      ]
+    },
+    {
+      "source": "https://www.goodrelations.org/",
+      "context": "domains[commerce] / countries[*]",
+      "rawField": "gr:legalName",
+      "aliases": [
+        "provider",
+        "legalName",
+        "issuer",
+        "owner",
+        "corporate_entity",
+        "Organization"
+      ]
+    },
+    {
+      "source": "https://www.iata.org/",
+      "context": "domains[aviation] / regions[*]",
+      "rawField": "iata:Airline.name",
+      "aliases": [
+        "provider",
+        "legalName",
+        "issuer",
+        "owner",
+        "corporate_entity",
+        "Organization"
+      ]
+    },
+    {
+      "source": "https://www.legalxml.gov/namespaces/legaldocml",
+      "context": "domains[legal,government] / countries[*]",
+      "rawField": "legal:Authority.name",
+      "aliases": [
+        "provider",
+        "legalName",
+        "issuer",
+        "owner",
+        "corporate_entity",
+        "Organization"
+      ]
+    },
+    {
+      "source": "https://www.loc.gov/bibframe",
+      "context": "domains[libraries,archives] / regions[*]",
+      "rawField": "bib:Agent.name",
+      "aliases": [
+        "provider",
+        "legalName",
+        "issuer",
+        "owner",
+        "corporate_entity",
+        "Organization"
+      ]
+    },
+    {
+      "source": "https://www.nist.gov",
+      "context": "countries[US] / domains[critical-infrastructure]",
+      "rawField": "systemOwner",
+      "aliases": [
+        "corporate_entity",
+        "owner"
+      ]
+    },
+    {
+      "source": "https://www.unece.org/cefact",
+      "context": "domains[trade,logistics] / regions[*]",
+      "rawField": "cefact:TradeParty.name",
+      "aliases": [
+        "provider",
+        "legalName",
+        "issuer",
+        "owner",
+        "corporate_entity",
+        "Organization"
+      ]
+    },
+    {
+      "source": "https://www.w3.org/2004/02/skos/core",
+      "context": "domains[taxonomies,knowledge] / regions[*]",
+      "rawField": "skos:prefLabel",
+      "aliases": [
+        "legalName",
+        "provider",
+        "name",
+        "Organization"
+      ]
+    },
+    {
+      "source": "https://www.w3.org/TR/vcard-rdf",
+      "context": "regions[EU]/nodes[vCard:org]",
+      "rawField": "organization-name",
+      "aliases": [
+        "legalName",
+        "corporate_entity"
+      ]
+    },
+    {
+      "source": "https://www.w3.org/ns/oa",
+      "context": "domains[annotation,web] / nodes[*]",
+      "rawField": "oa:motivatedBy",
+      "aliases": [
+        "legalName",
+        "issuer",
+        "provider",
+        "Organization"
+      ]
+    },
+    {
+      "source": "https://www.w3.org/ns/odrl",
+      "context": "regions[EU] / domains[legal-frameworks]",
+      "rawField": "assigner",
+      "aliases": [
+        "issuer",
+        "provider",
+        "owner"
+      ]
+    },
+    {
+      "source": "https://www.w3.org/ns/odrl",
+      "context": "domains[legal] / nodes[*]",
+      "rawField": "issuer",
+      "aliases": [
+        "corporate_entity",
+        "provider",
+        "owner"
+      ]
+    },
+    {
+      "source": "https://www.w3.org/ns/org",
+      "context": "domains[organization] / nodes[*]",
+      "rawField": "legalName",
+      "aliases": [
+        "issuer",
+        "provider",
+        "Organization"
+      ]
+    },
+    {
+      "source": "https://www.w3.org/ns/prov",
+      "context": "domains[legal] / nodes[*]",
+      "rawField": "agent",
+      "aliases": [
+        "issuer",
+        "provider",
+        "owner"
+      ]
+    },
+    {
+      "source": "https://www.w3.org/ns/prov",
+      "context": "domains[provenance]/nodes[prov:Agent]",
+      "rawField": "prov:wasAttributedTo",
+      "aliases": [
+        "issuer",
+        "owner"
+      ]
+    },
+    {
+      "source": "https://www.w3.org/ns/solid/terms",
+      "context": "regions[DACH] / domains[identity]",
+      "rawField": "oidcIssuer",
+      "aliases": [
+        "issuer",
+        "provider"
+      ]
+    },
+    {
+      "source": "urn:iso:std:iso:20022:tech:xsd",
+      "context": "domains[finance] / countries[*]",
+      "rawField": "iso20022:PtyId.Nm",
+      "aliases": [
+        "provider",
+        "legalName",
+        "issuer",
+        "owner",
+        "corporate_entity",
+        "Organization"
+      ]
+    },
+    {
+      "source": "https://schema.org/identifier",
+      "context": "E-Commerce / Global Identity",
+      "rawField": "identifier",
+      "aliases": [
+        "id",
+        "sku",
+        "ean",
+        "isbn",
+        "serialNumber",
+        "upc",
+        "pkey",
+        "gtin"
+      ]
+    }
+  ]
+}

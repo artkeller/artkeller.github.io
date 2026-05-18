@@ -1,0 +1,16 @@
+{
+  "mappedTo": "urn:iof:schema:time#created#iso8601",
+  "definitions": [
+    {
+      "source": "ISO 8601 / RFC 3339",
+      "context": "Global Time Standards / Finance",
+      "rawField": "2026-05-17T23:50:00Z",
+      "aliases": [
+        "ZuluTime",
+        "GMT",
+        "UTC",
+        "EpochTimestamp"
+      ]
+    }
+  ]
+}

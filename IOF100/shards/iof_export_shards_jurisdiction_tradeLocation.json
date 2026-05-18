@@ -1,0 +1,15 @@
+{
+  "mappedTo": "urn:iof:schema:jurisdiction#tradeLocation",
+  "definitions": [
+    {
+      "source": "UN/LOCODE",
+      "context": "Global Trade / Ports",
+      "rawField": "Code",
+      "aliases": [
+        "LocationCode",
+        "PortCode",
+        "UNLocationCode"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "mappedTo": "urn:iof:schema:network#entryPoint#zeroTrust",
+  "definitions": [
+    {
+      "source": "Zero Trust Architecture (NIST 800-207)",
+      "context": "Defense / Enterprise Security",
+      "rawField": "PolicyEnforcementPoint (PEP)",
+      "aliases": [
+        "Proxy",
+        "FirewallRule",
+        "Gateway",
+        "MicrosegmentationGateway"
+      ]
+    }
+  ]
+}

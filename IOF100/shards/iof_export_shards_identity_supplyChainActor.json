@@ -1,0 +1,17 @@
+{
+  "mappedTo": "urn:iof:schema:identity#supplyChainActor",
+  "definitions": [
+    {
+      "source": "UN/CEFACT CCTS",
+      "context": "Global Supply Chain / Logistics",
+      "rawField": " partyIdentification.ID",
+      "aliases": [
+        "NAICS",
+        "GLN",
+        "SIC",
+        "DUNS",
+        "VATID"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "mappedTo": "urn:iof:schema:identity#industrialEntity",
+  "definitions": [
+    {
+      "source": "GAIA-X Participant Credential",
+      "context": "European Data Spaces / Heavy Industry",
+      "rawField": "gaiaXParticipantCredential.subject.legalPersonName",
+      "aliases": [
+        "TradingName",
+        "CompanyRegistrationName",
+        "LegalName"
+      ]
+    }
+  ]
+}

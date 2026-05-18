@@ -1,0 +1,15 @@
+{
+  "mappedTo": "urn:iof:schema:jurisdiction#travel",
+  "definitions": [
+    {
+      "source": "IATA NDC (New Distribution Capability)",
+      "context": "Aviation / Travel",
+      "rawField": "Offer.OfferItem.OriginLocation.IATACode",
+      "aliases": [
+        "DepartureAirport",
+        "OriginCity",
+        "JurisdictionOfDeparture"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "mappedTo": "urn:iof:schema:network#entryPoint#financial",
+  "definitions": [
+    {
+      "source": "ISO 20022 (pain.008)",
+      "context": "Banking / SWIFT",
+      "rawField": "RoutingInformation.InstructingBank.BIC",
+      "aliases": [
+        "FinancialRoutingGateway",
+        "BankIdentifierCode",
+        "SWIFTBIC"
+      ]
+    }
+  ]
+}

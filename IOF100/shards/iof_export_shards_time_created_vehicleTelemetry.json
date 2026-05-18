@@ -1,0 +1,15 @@
+{
+  "mappedTo": "urn:iof:schema:time#created#vehicleTelemetry",
+  "definitions": [
+    {
+      "source": "SAE J1939 (Heavy Duty Vehicles)",
+      "context": "Automotive / Trucking",
+      "rawField": "PGN 65265 (Engine Hours)",
+      "aliases": [
+        "HoursOfOperation",
+        "Odometer",
+        "EngineRuntime"
+      ]
+    }
+  ]
+}

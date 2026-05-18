@@ -1,0 +1,16 @@
+{
+  "mappedTo": "urn:iof:schema:network#entryPoint#infrastructure",
+  "definitions": [
+    {
+      "source": "SolarWinds / SNMP MIBs",
+      "context": "Network Management / IT Ops",
+      "rawField": "ifEntry.ifIndex",
+      "aliases": [
+        "PortID",
+        "NetworkNode",
+        "InterfaceIndex",
+        "ManagementIP"
+      ]
+    }
+  ]
+}

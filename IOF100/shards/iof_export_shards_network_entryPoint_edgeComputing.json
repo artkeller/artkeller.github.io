@@ -1,0 +1,15 @@
+{
+  "mappedTo": "urn:iof:schema:network#entryPoint#edgeComputing",
+  "definitions": [
+    {
+      "source": "https://www.etsi.org/technologies/multi-access-edge-computing",
+      "context": "5G / Telecom Edge",
+      "rawField": "MECApplication.dnsName",
+      "aliases": [
+        "EdgeAppURL",
+        "LocalBreakoutPoint",
+        "MECHost"
+      ]
+    }
+  ]
+}

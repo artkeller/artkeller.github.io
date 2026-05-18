@@ -1,0 +1,195 @@
+{
+  "mappedTo": "urn:iof:schema:jurisdiction",
+  "definitions": [
+    {
+      "source": "http://hl7.org/fhir",
+      "context": "domains[health] / regions[*]",
+      "rawField": "fhir:Organization.address.country",
+      "aliases": [
+        "territory",
+        "spatialCoverage",
+        "legalJurisdiction",
+        "country"
+      ]
+    },
+    {
+      "source": "http://purl.org/dc/terms/",
+      "context": "domains[legal]/nodes[dct:jurisdiction]",
+      "rawField": "dct:coverage",
+      "aliases": [
+        "territory",
+        "legalJurisdiction"
+      ]
+    },
+    {
+      "source": "http://www.w3.org/2003/01/geo/wgs84_pos",
+      "context": "regions[DACH]/nodes[geo:lat/long]",
+      "rawField": "spatial",
+      "aliases": [
+        "target_region",
+        "jurisdiction"
+      ]
+    },
+    {
+      "source": "https://registry.identifiers.org/registry/gleif",
+      "context": "domains[finance] / regions[*]",
+      "rawField": "gleif:RegistrationAuthority.country",
+      "aliases": [
+        "territory",
+        "spatialCoverage",
+        "legalJurisdiction",
+        "country"
+      ]
+    },
+    {
+      "source": "https://schema.org",
+      "context": "domains[infrastructure] / nodes[*] | domains[legal] / countries[US]",
+      "rawField": "jurisdiction",
+      "aliases": [
+        "country",
+        "target_region",
+        "territory",
+        "spatialCoverage",
+        "legalJurisdiction"
+      ]
+    },
+    {
+      "source": "https://schema.org",
+      "context": "countries[*] / regions[G7] | countries[US]/domains[ecommerce] | countries[*] / regions[G7] / domains[*] | countries[*] / regions[G7,EU] | countries[*] / regions[*] | countries[*] / regions[EU]",
+      "rawField": "spatialCoverage",
+      "aliases": [
+        "jurisdiction",
+        "country",
+        "target_region",
+        "territory",
+        "legalJurisdiction"
+      ]
+    },
+    {
+      "source": "https://www.gaia-x.eu/",
+      "context": "domains[cloud] / regions[EU]",
+      "rawField": "gaiax:participant.location.country",
+      "aliases": [
+        "territory",
+        "spatialCoverage",
+        "legalJurisdiction",
+        "country"
+      ]
+    },
+    {
+      "source": "https://www.iata.org/",
+      "context": "domains[aviation] / countries[*]",
+      "rawField": "iata:Airport.location.country",
+      "aliases": [
+        "territory",
+        "spatialCoverage",
+        "legalJurisdiction",
+        "country"
+      ]
+    },
+    {
+      "source": "https://www.iso.org/standard/76518.html",
+      "context": "countries[*] / domains[industrial-digital-twin]",
+      "rawField": "administrativeArea",
+      "aliases": [
+        "territory",
+        "target_region",
+        "legalJurisdiction"
+      ]
+    },
+    {
+      "source": "https://www.legalxml.gov/namespaces/legaldocml",
+      "context": "domains[legal] / regions[*]",
+      "rawField": "legal:Jurisdiction.country",
+      "aliases": [
+        "territory",
+        "spatialCoverage",
+        "legalJurisdiction",
+        "country"
+      ]
+    },
+    {
+      "source": "https://www.unece.org/cefact",
+      "context": "domains[trade] / countries[*]",
+      "rawField": "cefact:TradeParty.postalAddress.countryCode",
+      "aliases": [
+        "territory",
+        "spatialCoverage",
+        "legalJurisdiction",
+        "country"
+      ]
+    },
+    {
+      "source": "https://www.w3.org/2004/02/skos/core",
+      "context": "domains[taxonomies] / nodes[*]",
+      "rawField": "skos:inScheme",
+      "aliases": [
+        "territory",
+        "spatialCoverage",
+        "legalJurisdiction",
+        "country"
+      ]
+    },
+    {
+      "source": "https://www.w3.org/TR/vocab-dcat/",
+      "context": "countries[*] / domains[data-governance]",
+      "rawField": "jurisdiction",
+      "aliases": [
+        "territory",
+        "legalJurisdiction"
+      ]
+    },
+    {
+      "source": "https://www.w3.org/ns/dcat",
+      "context": "regions[EU] / domains[data-space]",
+      "rawField": "spatial",
+      "aliases": [
+        "territory",
+        "jurisdiction",
+        "country"
+      ]
+    },
+    {
+      "source": "https://www.w3.org/ns/odrl",
+      "context": "domains[legal] / nodes[*]",
+      "rawField": "jurisdiction",
+      "aliases": [
+        "territory",
+        "spatialCoverage",
+        "legalJurisdiction",
+        "country"
+      ]
+    },
+    {
+      "source": "https://www.w3.org/ns/org",
+      "context": "domains[organization] / nodes[*]",
+      "rawField": "hasRegisteredAddress",
+      "aliases": [
+        "territory",
+        "legalJurisdiction",
+        "country"
+      ]
+    },
+    {
+      "source": "urn:iso:std:iso:20022:tech:xsd",
+      "context": "domains[finance] / regions[*]",
+      "rawField": "iso20022:PtyPostalAdr.Ctry",
+      "aliases": [
+        "territory",
+        "spatialCoverage",
+        "legalJurisdiction",
+        "country"
+      ]
+    },
+    {
+      "source": "schema.org/jurisdiction",
+      "context": "General Web / Legal",
+      "rawField": "jurisdiction",
+      "aliases": [
+        "governedBy",
+        "legalJurisdiction",
+        "applicableJurisdiction"
+      ]
+    }
+  ]
+}

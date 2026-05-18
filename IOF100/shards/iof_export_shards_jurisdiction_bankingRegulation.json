@@ -1,0 +1,15 @@
+{
+  "mappedTo": "urn:iof:schema:jurisdiction#bankingRegulation",
+  "definitions": [
+    {
+      "source": "https://www.cordra.org/",
+      "context": "Banking Regulation / EU",
+      "rawField": "LegalEntity.LegalAddress.Country",
+      "aliases": [
+        "DomicileCountry",
+        "HeadOfficeCountry",
+        "RegisteredOffice"
+      ]
+    }
+  ]
+}

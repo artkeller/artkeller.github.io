@@ -1,0 +1,191 @@
+{
+  "mappedTo": "urn:iof:schema:time#created",
+  "definitions": [
+    {
+      "source": "http://purl.org/dc/terms/",
+      "context": "regions[G7]/domains[publishing]",
+      "rawField": "dct:issued",
+      "aliases": [
+        "datePublished",
+        "validFrom"
+      ]
+    },
+    {
+      "source": "http://www.openactive.io/ns",
+      "context": "domains[sports] / nodes[*]",
+      "rawField": "oa:activityStatus",
+      "aliases": [
+        "datePublished",
+        "created",
+        "issuedAt",
+        "validFrom",
+        "timestamp"
+      ]
+    },
+    {
+      "source": "http://www.w3.org/2006/time",
+      "context": "domains[temporal] / nodes[*]",
+      "rawField": "time:hasBeginning",
+      "aliases": [
+        "datePublished",
+        "validFrom",
+        "created",
+        "issuedAt"
+      ]
+    },
+    {
+      "source": "http://www.w3.org/2006/time",
+      "context": "domains[*] / regions[*]",
+      "rawField": "time:inXSDDateTime",
+      "aliases": [
+        "datePublished",
+        "created",
+        "issuedAt",
+        "validFrom",
+        "timestamp"
+      ]
+    },
+    {
+      "source": "http://www.w3.org/ns/prov",
+      "context": "domains[infrastructure] / nodes[*]",
+      "rawField": "generatedAtTime",
+      "aliases": [
+        "timestamp",
+        "endedAtTime",
+        "startedAtTime",
+        "issuedAt"
+      ]
+    },
+    {
+      "source": "http://www.w3.org/ns/ssn/",
+      "context": "domains[IoT] / nodes[*]",
+      "rawField": "ssn:observationSamplingTime",
+      "aliases": [
+        "timestamp",
+        "validFrom",
+        "created",
+        "issuedAt"
+      ]
+    },
+    {
+      "source": "https://cidoc-crm.org/",
+      "context": "domains[heritage] / nodes[*]",
+      "rawField": "crm:P87_is_identified_by",
+      "aliases": [
+        "timestamp",
+        "validFrom",
+        "created",
+        "issuedAt"
+      ]
+    },
+    {
+      "source": "https://eur-lex.europa.eu",
+      "context": "regions[EU] / domains[compliance]",
+      "rawField": "entryIntoForceDate",
+      "aliases": [
+        "validFrom",
+        "issuedAt"
+      ]
+    },
+    {
+      "source": "https://schema.org",
+      "context": "countries[*]/nodes[CreativeWork]",
+      "rawField": "dateCreated",
+      "aliases": [
+        "created",
+        "testedAt"
+      ]
+    },
+    {
+      "source": "https://schema.org",
+      "context": "domains[publishing] / nodes[*] | countries[*] / regions[DACH]",
+      "rawField": "datePublished",
+      "aliases": [
+        "testedAt",
+        "created",
+        "issuedAt",
+        "validFrom",
+        "timestamp"
+      ]
+    },
+    {
+      "source": "https://schema.org",
+      "context": "countries[*] / regions[*]",
+      "rawField": "validFrom",
+      "aliases": [
+        "datePublished",
+        "testedAt",
+        "created",
+        "issuedAt",
+        "timestamp"
+      ]
+    },
+    {
+      "source": "https://www.iata.org/",
+      "context": "domains[aviation] / nodes[*]",
+      "rawField": "iata:FlightStatus.updateTime",
+      "aliases": [
+        "timestamp",
+        "validFrom",
+        "created",
+        "issuedAt"
+      ]
+    },
+    {
+      "source": "https://www.w3.org/ns/activitystreams",
+      "context": "domains[social-platforms] / nodes[federated-api] | domains[social] / nodes[*]",
+      "rawField": "published",
+      "aliases": [
+        "timestamp",
+        "created",
+        "validFrom",
+        "issuedAt"
+      ]
+    },
+    {
+      "source": "https://www.w3.org/ns/prov",
+      "context": "domains[infrastructure] / nodes[*] | domains[workflow]/nodes[prov:Activity] | domains[infrastructure] / regions[EU] | domains[provenance] / nodes[*]",
+      "rawField": "generatedAtTime",
+      "aliases": [
+        "datePublished",
+        "created",
+        "issuedAt",
+        "validFrom",
+        "timestamp"
+      ]
+    },
+    {
+      "source": "https://www.w3.org/ns/prov",
+      "context": "domains[infrastructure] / nodes[*]",
+      "rawField": "validFrom",
+      "aliases": [
+        "datePublished",
+        "testedAt",
+        "created",
+        "issuedAt",
+        "timestamp"
+      ]
+    },
+    {
+      "source": "urn:iso:std:iso:20022:tech:xsd",
+      "context": "domains[finance] / nodes[*]",
+      "rawField": "iso20022:MsgId",
+      "aliases": [
+        "timestamp",
+        "validFrom",
+        "created",
+        "issuedAt"
+      ]
+    },
+    {
+      "source": "schema.org/dateCreated",
+      "context": "General Metadata",
+      "rawField": "dateCreated",
+      "aliases": [
+        "OriginationDate",
+        "RegistrationDate",
+        "CreationDate"
+      ]
+    }
+  ]
+}

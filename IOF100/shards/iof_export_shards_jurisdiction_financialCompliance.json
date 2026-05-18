@@ -1,0 +1,15 @@
+{
+  "mappedTo": "urn:iof:schema:jurisdiction#financialCompliance",
+  "definitions": [
+    {
+      "source": "FATF (Financial Action Task Force)",
+      "context": "Anti-Money Laundering (AML) / Finance",
+      "rawField": "BeneficialOwnerCountry",
+      "aliases": [
+        "TaxResidency",
+        "SanctionsListCountry",
+        "RiskJurisdiction"
+      ]
+    }
+  ]
+}

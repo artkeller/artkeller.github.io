@@ -1,0 +1,15 @@
+{
+  "mappedTo": "urn:iof:schema:network#entryPoint#anonymous",
+  "definitions": [
+    {
+      "source": "Tor Hidden Services (v3)",
+      "context": "Dark Web / Anonymity Networks",
+      "rawField": ".onion address",
+      "aliases": [
+        "HiddenServiceURL",
+        "IntroPoint",
+        "RendezvousPoint"
+      ]
+    }
+  ]
+}
