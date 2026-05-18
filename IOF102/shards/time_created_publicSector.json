@@ -1,0 +1,15 @@
+{
+  "mappedTo": "urn:iof:schema:time#created#publicSector",
+  "definitions": [
+    {
+      "source": "DCAT (Data Catalog Vocabulary)",
+      "context": "Government Open Data / EU",
+      "rawField": "dct:issued",
+      "aliases": [
+        "PublicationDate",
+        "GovernmentDataIssuance",
+        "ReleaseDate"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,185 @@
+{
+  "mappedTo": "urn:iof:schema:network#entryPoint",
+  "definitions": [
+    {
+      "source": "http://hl7.org/fhir",
+      "context": "domains[health] / nodes[*]",
+      "rawField": "fhir:Organization.endpoint",
+      "aliases": [
+        "endpoint",
+        "apiUrl",
+        "url",
+        "entryPoint"
+      ]
+    },
+    {
+      "source": "http://xmlns.com/foaf/0.1/",
+      "context": "countries[*] / regions[G7]",
+      "rawField": "homepage",
+      "aliases": [
+        "endpoint",
+        "apiUrl",
+        "url",
+        "entryPoint"
+      ]
+    },
+    {
+      "source": "https://schema.org",
+      "context": "domains[apis] / nodes[serviceEndpoints] | domains[API]/nodes[schema:EntryPoint] | countries[*] / regions[*] / domains[AI-platforms] / nodes[*] | domains[*] / nodes[API] | domains[infrastructure] / nodes[*]",
+      "rawField": "url",
+      "aliases": [
+        "endpoint",
+        "apiUrl",
+        "targetProduct",
+        "entryPoint"
+      ]
+    },
+    {
+      "source": "https://schema.org",
+      "context": "domains[infrastructure] / nodes[api]",
+      "rawField": "urlTemplate",
+      "aliases": [
+        "target",
+        "endpoint",
+        "apiUrl",
+        "url"
+      ]
+    },
+    {
+      "source": "https://spec.openapis.org/oas/latest.html",
+      "context": "domains[api-management] / nodes[rest-gateways]",
+      "rawField": "servers.url",
+      "aliases": [
+        "endpoint",
+        "apiUrl",
+        "entryPoint"
+      ]
+    },
+    {
+      "source": "https://spec.openapis.org/oas/v3.1",
+      "context": "domains[API,platforms] / nodes[*]",
+      "rawField": "openapi:servers.url",
+      "aliases": [
+        "endpoint",
+        "apiUrl",
+        "url",
+        "entryPoint"
+      ]
+    },
+    {
+      "source": "https://www.gaia-x.eu/",
+      "context": "domains[cloud] / nodes[*]",
+      "rawField": "gaiax:service.endpoint",
+      "aliases": [
+        "endpoint",
+        "apiUrl",
+        "url",
+        "entryPoint"
+      ]
+    },
+    {
+      "source": "https://www.goodrelations.org/",
+      "context": "domains[commerce] / nodes[*]",
+      "rawField": "gr:hasPriceSpecification",
+      "aliases": [
+        "endpoint",
+        "apiUrl",
+        "url",
+        "entryPoint"
+      ]
+    },
+    {
+      "source": "https://www.ietf.org/rfc/rfc8288",
+      "context": "domains[web,API] / nodes[*]",
+      "rawField": "Link: rel",
+      "aliases": [
+        "endpoint",
+        "apiUrl",
+        "url",
+        "entryPoint"
+      ]
+    },
+    {
+      "source": "https://www.legalxml.gov/namespaces/legaldocml",
+      "context": "domains[legal] / nodes[*]",
+      "rawField": "legal:Fragment.src",
+      "aliases": [
+        "endpoint",
+        "apiUrl",
+        "url",
+        "entryPoint"
+      ]
+    },
+    {
+      "source": "https://www.loc.gov/bibframe",
+      "context": "domains[archives] / nodes[*]",
+      "rawField": "bib:Instance.identifiedBy",
+      "aliases": [
+        "endpoint",
+        "apiUrl",
+        "url",
+        "entryPoint"
+      ]
+    },
+    {
+      "source": "https://www.w3.org/TR/hydra/",
+      "context": "domains[hypermedia]/nodes[hydra:Operation]",
+      "rawField": "hydra:target",
+      "aliases": [
+        "targetProduct",
+        "entryPoint"
+      ]
+    },
+    {
+      "source": "https://www.w3.org/TR/ldp/",
+      "context": "nodes[LDP-RS]",
+      "rawField": "ldp:hasMemberRelation",
+      "aliases": [
+        "endpoint",
+        "apiUrl",
+        "entryPoint"
+      ]
+    },
+    {
+      "source": "https://www.w3.org/ns/activitystreams",
+      "context": "domains[social] / nodes[*]",
+      "rawField": "url",
+      "aliases": [
+        "endpoint",
+        "targetProduct"
+      ]
+    },
+    {
+      "source": "https://www.w3.org/ns/dcat",
+      "context": "domains[infrastructure] / nodes[*]",
+      "rawField": "endpointURL",
+      "aliases": [
+        "apiUrl",
+        "url",
+        "entryPoint"
+      ]
+    },
+    {
+      "source": "https://www.w3.org/ns/oa",
+      "context": "domains[annotation] / nodes[*]",
+      "rawField": "oa:hasTarget",
+      "aliases": [
+        "endpoint",
+        "apiUrl",
+        "url",
+        "entryPoint"
+      ]
+    },
+    {
+      "source": "schema.org/entryPoint",
+      "context": "Web Architecture",
+      "rawField": "entryPoint",
+      "aliases": [
+        "startUrl",
+        "action",
+        "url",
+        "loginUrl"
+      ]
+    }
+  ]
+}

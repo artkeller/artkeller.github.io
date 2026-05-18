@@ -1,0 +1,16 @@
+{
+  "mappedTo": "urn:iof:schema:jurisdiction#cryptographicJurisdiction",
+  "definitions": [
+    {
+      "source": "ITU-T X.509 / RFC 5280",
+      "context": "Cybersecurity / PKI / Defense",
+      "rawField": "Certificate.Subject.C",
+      "aliases": [
+        "CountryName",
+        "O",
+        "IssuerDomain",
+        "Organization"
+      ]
+    }
+  ]
+}

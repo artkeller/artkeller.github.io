@@ -1,0 +1,16 @@
+{
+  "mappedTo": "urn:iof:schema:time#created#archival",
+  "definitions": [
+    {
+      "source": "Dublin Core (dcterms)",
+      "context": "Library Science / Archival",
+      "rawField": "dcterms:created",
+      "aliases": [
+        "DateCopyrighted",
+        "DateCreated",
+        "DateSubmitted",
+        "DateAccepted"
+      ]
+    }
+  ]
+}

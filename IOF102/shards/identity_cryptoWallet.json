@@ -1,0 +1,15 @@
+{
+  "mappedTo": "urn:iof:schema:identity#cryptoWallet",
+  "definitions": [
+    {
+      "source": "Bitcoin Protocol (BIP-32)",
+      "context": "Cryptocurrency / Decentralized Finance",
+      "rawField": "m/44'/0'/0'/0/0",
+      "aliases": [
+        "DerivationPath",
+        "HDWalletPath",
+        "AccountIndex"
+      ]
+    }
+  ]
+}

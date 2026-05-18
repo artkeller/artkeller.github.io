@@ -1,0 +1,19 @@
+{
+  "specVersion": "open-iof-config/1.0",
+  "tool": "IOF Validator",
+  "version": "10.2.0",
+  "ui": {
+    "title": "IOF Validator",
+    "subtitle": "Internet Ontology Framework",
+    "defaultGovernance": null
+  },
+  "cache": {
+    "strategy": "conditional",
+    "comment": "Files are cached after first load. Server ETag/Last-Modified triggers reload."
+  },
+  "validationScope": {
+    "validates": ["governance", "policies", "regions", "domains", "node-reachability"],
+    "doesNotValidate": ["analysis-profiles", "measurement-profiles"],
+    "disclaimer": "Analysis and measurement profiles are loaded for display only. Semantic profile validation is not performed in this version."
+  }
+}

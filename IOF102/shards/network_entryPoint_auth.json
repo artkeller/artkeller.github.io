@@ -1,0 +1,15 @@
+{
+  "mappedTo": "urn:iof:schema:network#entryPoint#auth",
+  "definitions": [
+    {
+      "source": "https://www.w3.org/TR/webauthn-2/",
+      "context": "Passwordless Authentication",
+      "rawField": "rp.id",
+      "aliases": [
+        "RelyingPartyID",
+        "AuthOrigin",
+        "EffectiveDomain"
+      ]
+    }
+  ]
+}

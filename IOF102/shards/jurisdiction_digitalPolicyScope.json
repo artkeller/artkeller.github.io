@@ -1,0 +1,16 @@
+{
+  "mappedTo": "urn:iof:schema:jurisdiction#digitalPolicyScope",
+  "definitions": [
+    {
+      "source": "W3C ODRL (Offer)",
+      "context": "Digital Rights / Content Licensing",
+      "rawField": "policy.target.spatial",
+      "aliases": [
+        "Territory",
+        "SpatialConstraint",
+        "AssetScope",
+        "GeoFence"
+      ]
+    }
+  ]
+}

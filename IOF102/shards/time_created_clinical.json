@@ -1,0 +1,15 @@
+{
+  "mappedTo": "urn:iof:schema:time#created#clinical",
+  "definitions": [
+    {
+      "source": "HL7 FHIR (Encounter Resource)",
+      "context": "Healthcare",
+      "rawField": "period.start",
+      "aliases": [
+        "AdmissionTime",
+        "TreatmentStartDate",
+        "VisitStart"
+      ]
+    }
+  ]
+}

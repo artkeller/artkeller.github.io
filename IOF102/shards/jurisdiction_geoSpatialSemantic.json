@@ -1,0 +1,16 @@
+{
+  "mappedTo": "urn:iof:schema:jurisdiction#geoSpatialSemantic",
+  "definitions": [
+    {
+      "source": "OGC GeoSPARQL",
+      "context": "Geospatial Semantic Web",
+      "rawField": "geo:hasGeometry",
+      "aliases": [
+        "GML",
+        "Geometry",
+        "SpatialReferenceSystem",
+        "WKT"
+      ]
+    }
+  ]
+}

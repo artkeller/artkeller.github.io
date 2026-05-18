@@ -1,0 +1,15 @@
+{
+  "mappedTo": "urn:iof:schema:network#entryPoint#integrity",
+  "definitions": [
+    {
+      "source": "W3C WebAppSec (Subresource Integrity)",
+      "context": "Web Security",
+      "rawField": "integrity",
+      "aliases": [
+        "ContentVerification",
+        "SRIHash",
+        "Checksum"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "mappedTo": "urn:iof:schema:jurisdiction#sovereignTerritory",
+  "definitions": [
+    {
+      "source": "ISO 3166-1 / ISO 3166-2",
+      "context": "Geopolitical / Regional Standards",
+      "rawField": "CountryCode",
+      "aliases": [
+        "ISO3166Alpha2",
+        "ISO3166Alpha3",
+        "StateCode",
+        "CountrySubdivisionCode"
+      ]
+    }
+  ]
+}

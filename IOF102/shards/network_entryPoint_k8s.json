@@ -1,0 +1,16 @@
+{
+  "mappedTo": "urn:iof:schema:network#entryPoint#k8s",
+  "definitions": [
+    {
+      "source": "Kubernetes (Service Spec)",
+      "context": "Cloud Native / Microservices",
+      "rawField": "spec.clusterIP",
+      "aliases": [
+        "InternalEndpoint",
+        "ServiceIP",
+        "LoadBalancerIP",
+        "ClusterVirtualIP"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "specVersion": "open-iof-config/1.0",
+  "tool": "IOF Mission Generator",
+  "version": "10.2.0",
+  "authority": {
+    "organisation": "secon trust consult",
+    "namespaceAuthority": "open-iof.secon-tc.eu",
+    "governanceModel": "controlled-semantic-authority"
+  },
+  "defaults": {
+    "identityProfile": "hybrid",
+    "resourceNS": "urn:iof:",
+    "ontologyNS": "https://open-iof.secon-tc.eu/ns#",
+    "contextURL": "https://open-iof.secon-tc.eu/context.jsonld",
+    "includeProfiles": "embedded",
+    "includeSuspected": "include",
+    "includeDeleted": "audit",
+    "includeCache": "no"
+  },
+  "profiles": {
+    "preservation": {
+      "label": "Preservation",
+      "desc": "Pure URN — no DNS dependency, maximum longevity",
+      "resourceNS": "urn:iof:",
+      "ontologyNS": "urn:iof:schema:",
+      "contextMode": "embedded",
+      "dereferenceable": false,
+      "preservationClass": "LTP-A"
+    },
+    "hybrid": {
+      "label": "Hybrid",
+      "desc": "URN IDs + HTTPS ontology — default, recommended",
+      "resourceNS": "urn:iof:",
+      "ontologyNS": "https://open-iof.secon-tc.eu/ns#",
+      "contextURL": "https://open-iof.secon-tc.eu/context.jsonld",
+      "contextMode": "https",
+      "dereferenceable": "partial",
+      "preservationClass": "LTP-B"
+    },
+    "web": {
+      "label": "Web",
+      "desc": "Fully dereferenceable HTTPS linked-data",
+      "resourceNS": "https://open-iof.secon-tc.eu/id/",
+      "ontologyNS": "https://open-iof.secon-tc.eu/ns#",
+      "contextURL": "https://open-iof.secon-tc.eu/context.jsonld",
+      "contextMode": "https",
+      "dereferenceable": true,
+      "preservationClass": "standard"
+    },
+    "offline": {
+      "label": "Offline",
+      "desc": "Closed local namespace — sovereign/airgapped environments",
+      "resourceNS": "local:iof:",
+      "ontologyNS": "local:iof:schema:",
+      "contextMode": "embedded",
+      "dereferenceable": false,
+      "preservationClass": "environment-dependent"
+    },
+    "federated": {
+      "label": "Federated",
+      "desc": "Mixed authority — user-defined namespace, dual resource+ontology NS",
+      "resourceNS": "",
+      "ontologyNS": "",
+      "contextMode": "distributed",
+      "dereferenceable": "conditional",
+      "preservationClass": "policy-dependent",
+      "federatedRules": {
+        "resourceNSField": "first-saved-namespace",
+        "ontologyNSField": "second-saved-namespace",
+        "fallbackProfile": "hybrid",
+        "syntaxValidation": {
+          "urnPattern": "^urn:[a-z][a-z0-9\\-]{0,31}:",
+          "httpsPattern": "^https?://"
+        }
+      }
+    }
+  },
+  "validatorDisclaimer": {
+    "scope": "governance-policy-nodes",
+    "notValidated": ["analysis-profiles", "measurement-profiles"],
+    "message": "This validator version validates governance structure, policy logic, region/domain resolution and node reachability only. Analysis profiles and measurement profiles are loaded and displayed but NOT semantically validated. Any-analyzer MUST apply its own profile validation before execution.",
+    "humanOversightRequired": true
+  }
+}
