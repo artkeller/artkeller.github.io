@@ -1,7 +1,7 @@
 {
   "specVersion": "open-iof-config/1.0",
   "tool": "IOF Validator",
-  "version": "10.2.0",
+  "version": "10.2.2",
   "ui": {
     "title": "IOF Validator",
     "subtitle": "Internet Ontology Framework",
