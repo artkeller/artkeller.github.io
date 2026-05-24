@@ -202,3 +202,35 @@ Die Webplattform hat sich seit 2018 von einer statischen Markupsprache zu einem 
 Für Webprogrammierer bedeutet dieser Wandel eine stetige Verschiebung hin zu deklarativen Lösungen. Die Popover API, Invoker Commands und verbesserte Formular-APIs zeigen deutlich die Richtung auf: Weniger imperativer Code, bessere Performance durch native Implementierungen und eine \"Sicherheit durch Design\", die direkt im Browser verankert ist.
 
 In der nahen Zukunft wird das Projekt \"**Open UI**\" eine zentrale Rolle spielen. Ziel ist es, auch hochkomplexe Komponenten wie Tab-Panels, anpassbare Select-Menüs und Karussells als native HTML-Elemente zu standardisieren. Die Webplattform wird damit immer mehr zu einem \"Low-Level-Toolkit\", das Entwicklern die Werkzeuge an die Hand gibt, um performante und barrierefreie Erlebnisse zu schaffen, ohne jedes Mal das Rad neu erfinden zu müssen. Die Beherrschung dieser neuen HTML-Erweiterungen ist daher für moderne Web-Professionals unerlässlich, um zukunftssichere und wartbare Applikationen zu entwickeln.
+
+---
+
+## Kompendium
+
+Ein praxisnahes Kompendium, das jede einzelne Fortentwicklung (also die inkrementellen Änderungen des Living Standards) isoliert erfasst, dokumentiert und direkt mit Code-Beispielen und Implementierungs-Anweisungen versieht, existiert aufgeteilt auf zwei zentrale Ressourcen.
+
+Da der Standard im Rahmen der Kooperation als „lebendes Dokument“ fortgeschrieben wird, gibt es kein statisches, gedrucktes Buch, sondern dynamische Repositories und spezielle Editionen:
+
+### 1. Das praxisorientierte Kompendium: Die „Developer Edition“ (WHATWG /dev)
+
+Die WHATWG stellt eine speziell für Anwendungsentwickler reduzierte und aufbereitete Version des gesamten HTML-Standards bereit. Während die Hauptspezifikation primär für Browser-Engine-Hersteller geschrieben ist (und extrem trockene Algorithmen enthält), filtert die **Developer Edition** diese Details heraus. Sie konzentriert sich ganz auf die semantische und praktische Anwendung der einzelnen Elemente und APIs – **vollständig unterlegt mit validen Code-Beispielen**:
+
+* **Dokument:** [HTML Standard for Web Developers](https://html.spec.whatwg.org/dev/)
+* **Inhalt:** Hier finden Sie zu jedem Element (z. B. `<dialog>`, `<picture>` oder neuen Formular-Attributen) konkrete Anwendungsfälle, Code-Snippets („Green Boxes“ mit Mustercode) sowie Richtlinien zur korrekten Verschachtelung und Barrierefreiheit.
+
+### 2. Das Verzeichnis jeder einzelnen Fortentwicklung: Die GitHub-Commits und "Workstreams"
+
+Um genau nachzuvollziehen, welche *einzelnen* Neuerungen und Änderungen („Fortentwicklungen“) seit dem letzten Review-Draft in den Standard eingeflossen sind, dient das offizielle GitHub-Repository. Jede Änderung, die später in die W3C-Empfehlung überführt wird, wird dort als isolierter *Pull Request* mit Erklärung dokumentiert:
+
+* **Das Änderungs-Kompendium:** [WHATWG HTML GitHub Commits](https://github.com/whatwg/html/commits/main)
+* **Die Standard-Historie:** Direkt im Hauptdokument gibt es zudem den Abschnitt **„Changes“**, der die evolutionären Sprünge und entfernten/hinzugefügten Features granular auflistet.
+
+### 3. Das plattformübergreifende How-To: MDN Web Docs (Mozilla/W3C/Open Web Docs)
+
+Obwohl das W3C die formalen Snapshots zertifiziert, greift die Community für das ultimative „How-To-Kompendium“ im Entwickleralltag auf das **MDN (Mozilla Developer Network)** zurück. MDN arbeitet eng mit den Arbeitsgruppen zusammen und dient als die verständliche Übersetzung der WHATWG/W3C-Entwürfe in verdaubare Tutorials:
+
+* **Dokument:** [MDN HTML Reference & Guides](https://developer.mozilla.org/en-US/docs/Web/HTML)
+* **Besonderheit:** Suchen Sie dort nach einem spezifischen neuen Feature (das gerade aus einem Review-Draft stammt), finden Sie dort:
+* Isolierte, interaktive Code-Beispiele.
+* Den exakten Browser-Kompatibilitäts-Status (wichtig für die W3C-Kriterien zur „Implementation Experience“).
+* Best Practices für den produktiven Einsatz.
