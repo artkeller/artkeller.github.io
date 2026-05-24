@@ -9,7 +9,7 @@ Die Architektur des World Wide Web hat seit dem Jahr 2018 eine fundamentale Tran
 
 Ein entscheidender Wendepunkt in der Geschichte von HTML markiert das Jahr 2019, in dem das World Wide Web Consortium (**W3C**) und die Web [Hypertext Application Technology Working Group (**WHATWG**)](https://html.spec.whatwg.org/multipage/grouping-content.html) ein Memorandum of Understanding unterzeichneten. Zuvor existierten oft divergierende Spezifikationen, wobei die WHATWG den \"**Living Standard**\" vorantrieb, während das W3C versuchte, statische \"Snapshots\" als Empfehlungen zu veröffentlichen. Diese Spaltung führte oft zu Verwirrung unter Entwicklern hinsichtlich der Browser-Interoperabilität und der korrekten Implementierung von APIs.   
 
-Durch die Einigung wird nun eine einzige, maßgebliche Version der HTML- und DOM-Spezifikationen in den Repositories der WHATWG entwickelt. Das W3C beteiligt sich direkt an dieser Arbeit, bringt Community-Feedback ein und überführt die **Review-Entwürfe der WHATWG** in **offizielle** **W3C-Empfehlungen**. Diese Konsolidierung hat die Interoperabilität zwischen den Browser-Engines massiv beschleunigt, da Implementierungshürden durch widersprüchliche Standards eliminiert wurden. Das Konzept des **Living Standard** bedeutet für den Programmierer, dass **HTML keine diskreten Versionsnummern wie \"HTML 6\" mehr erhalten** wird. Stattdessen wird die **Spezifikation kontinuierlich aktualisiert**, wobei neue Funktionen durch einen strengen Phasen-Prozess laufen, der die Implementierungssicherheit erhöht.   
+Durch die Einigung wird nun eine einzige, maßgebliche Version der HTML- und DOM-Spezifikationen in den Repositories der WHATWG entwickelt. Das [W3C](https://www.w3.org/2022/06/html-wg-charter.html) beteiligt sich direkt an dieser Arbeit, bringt Community-Feedback ein und überführt die **Review-Entwürfe der WHATWG** in **offizielle** **W3C-Empfehlungen**. Diese Konsolidierung hat die Interoperabilität zwischen den Browser-Engines massiv beschleunigt, da Implementierungshürden durch widersprüchliche Standards eliminiert wurden. Das Konzept des **Living Standard** bedeutet für den Programmierer, dass **HTML keine diskreten Versionsnummern wie "HTML 6" mehr erhalten** wird. Stattdessen wird die **Spezifikation kontinuierlich aktualisiert**, wobei neue Funktionen durch einen strengen Phasen-Prozess laufen, der die Implementierungssicherheit erhöht.   
 
 ## Der WHATWG Phasen-Prozess für neue Features
 
@@ -93,13 +93,13 @@ Durch die Erweiterung des `<details>`-Elements um das name-Attribut können nun 
 ```HTML
 
   <details name="faq">
-    <summary>Was ist HTML Living Standard?\</summary>
-    <p>Eine kontinuierlich aktualisierte Spezifikation\...\</p>
+    <summary>Was ist HTML Living Standard?</summary>
+    <p>Eine kontinuierlich aktualisierte Spezifikation...</p>
   </details>
 
   <details name="faq">
-    <summary>Was ist die Popover API?\</summary>
-    <p>Eine native Lösung für Overlays\...\</p>
+    <summary>Was ist die Popover API?</summary>
+    <p>Eine native Lösung für Overlays...</p>
   </details>
 
 ```
