@@ -37,10 +37,10 @@ Die Steuerung erfolgt deklarativ über das `popovertarget`-Attribut auf einem Bu
 
 | **Attribut/Modus** | **Wert** | **Funktionale Auswirkung** |
 |----|----|----|
-| popover | auto | Automatisches Schließen durch Klick außerhalb; unterstützt Light Dismiss. |
-| popover | manual | Muss explizit geschlossen werden; kein automatisches Schließen durch Klick außerhalb. |
-| popovertarget | ID | Verknüpft einen Trigger (Button) mit dem Popover-Element. |
-| popovertargetaction | toggle, show, hide | Definiert die spezifische Aktion des Triggers auf das Ziel. |
+| `popover` | `auto` | Automatisches Schließen durch Klick außerhalb; unterstützt Light Dismiss. |
+| `popover` | `manual` | Muss explizit geschlossen werden; kein automatisches Schließen durch Klick außerhalb. |
+| `popovertarget` | `ID` | Verknüpft einen Trigger (Button) mit dem Popover-Element. |
+| `popovertargetaction` | `toggle, show, hide` | Definiert die spezifische Aktion des Triggers auf das Ziel. |
 
 Diese API ist ein Paradebeispiel für die Strategie, komplexe Verhaltensweisen, die früher hunderte Zeilen JavaScript erforderten, in den Browser-Kern zu verschieben. Webprogrammierer profitieren hierbei nicht nur von reduziertem Code, sondern auch von einer inhärent besseren Barrierefreiheit, da der Browser die semantischen Beziehungen und Fokusfallen (**Focus Traps**) nativ versteht.   
 
@@ -60,11 +60,11 @@ Die **Invoker Commands API** vereinheitlicht und erweitert das Konzept, das mit 
 
 | **Befehl (Built-in)** | **Ziel-Element** | **Effekt** |
 |----|----|----|
-| show-modal | \<dialog\> | Ruft showModal() auf; öffnet Dialog als Modal. |
-| close | \<dialog\> | Schließt den Dialog. |
-| show-popover | Jedes mit popover | Zeigt das Popover an. |
-| toggle-popover | Jedes mit popover | Wechselt Sichtbarkeitsstatus des Popovers. |
-| \--custom-cmd | Beliebig | Löst ein CommandEvent aus, das in JS verarbeitet werden kann. |
+| `show-modal` | `<dialog> `| Ruft showModal() auf; öffnet Dialog als Modal. |
+| `close` | `<dialog>` | Schließt den Dialog. |
+| `show-popover` | Jedes mit `popover` | Zeigt das Popover an. |
+| `toggle-popover` | Jedes mit `popover` | Wechselt Sichtbarkeitsstatus des Popovers. |
+| `--custom-cmd` | Beliebig | Löst ein CommandEvent aus, das in JS verarbeitet werden kann. |
 
 Für den Webprogrammierer bedeutet dies eine Entkopplung von UI-Logik und Interaktions-Design. **Custom Commands** (beginnend mit \--) sind besonders wertvoll für Web Components. Ein Button kann tief in einer Komponenten-Hierarchie liegen und einen Befehl an eine entfernte Komponente senden, die lediglich einen `command-Event-Listener` registriert hat, was das \"**Prop-Drilling**\" von Callback-Funktionen überflüssig macht.   
 
@@ -72,7 +72,7 @@ Für den Webprogrammierer bedeutet dies eine Entkopplung von UI-Logik und Intera
 
 Ergänzend zu den klickbasierten Commands führen neuere Entwürfe das `interestfor`-Attribut ein. Dieses zielt auf Interaktionen ab, bei denen der Benutzer \"Interesse\" zeigt, wie etwa durch Hovern mit der Maus, Fokussieren per Tastatur oder langes Drücken auf Touch-Geräten.   
 
-Der Browser übernimmt hierbei die komplexe Zeitsteuerung (Delays), um zu verhindern, dass Tooltips oder Hovercards bei flüchtigen Mausbewegungen sofort aufpoppen. Dies verbessert die Benutzererfahrung und die Barrierefreiheit erheblich, da der Browser sicherstellt, dass diese \"Interest\"-Inhalte auch für Screenreader-Nutzer zugänglich sind, indem er automatisch aria-details-Beziehungen herstellt.   
+Der Browser übernimmt hierbei die komplexe Zeitsteuerung (Delays), um zu verhindern, dass Tooltips oder Hovercards bei flüchtigen Mausbewegungen sofort aufpoppen. Dies verbessert die Benutzererfahrung und die Barrierefreiheit erheblich, da der Browser sicherstellt, dass diese \"Interest\"-Inhalte auch für Screenreader-Nutzer zugänglich sind, indem er automatisch `aria-details`-Beziehungen herstellt.   
 
 ## Semantische Präzision und Barrierefreiheit
 
@@ -80,7 +80,7 @@ Seit 2018 wurden gezielt Elemente und Attribute eingeführt, die häufige UI-Pat
 
 ### Das `<search>`-Element: Ein neuer Landmark
 
-Das `<search>`-Element ist eine der bedeutendsten semantischen Ergänzungen der letzten Jahre. Es dient als Container für alle Elemente, die Teil einer Such- oder Filterfunktionalität sind. Historisch mussten Entwickler hierfür ein \<form role=\"search\"\> verwenden. Das \<search\>-Element bietet nun eine implizite ARIA-Rolle von search und definiert einen entsprechenden Landmark im Dokument.   
+Das `<search>`-Element ist eine der bedeutendsten semantischen Ergänzungen der letzten Jahre. Es dient als Container für alle Elemente, die Teil einer Such- oder Filterfunktionalität sind. Historisch mussten Entwickler hierfür ein \<form role=\"search\"\> verwenden. Das `<search>`-Element bietet nun eine implizite ARIA-Rolle von search und definiert einen entsprechenden Landmark im Dokument.   
 
 Die Verwendung des `<search>`-Elements signalisiert Assistenztechnologien präzise, wo sich die Suchfunktion befindet, unabhängig davon, ob die Suche clientseitig via JavaScript oder serverseitig via Formular-Submit erfolgt. Es ist jedoch darauf zu achten, dass das Element nicht zur Anzeige der eigentlichen Suchergebnisse gedacht ist, es sei denn, es handelt sich um dynamische Vorschläge während der Eingabe.   
 
@@ -116,10 +116,10 @@ Durch das Setzen der statischen Eigenschaft `formAssociated = true` signalisiert
 
 | **Methode/Eigenschaft** | **Zweck** | **Nutzen für den Programmierer** |
 |----|----|----|
-| setFormValue() | Übermittelt den aktuellen Wert der Komponente an das Formular. | Eigene Komponenten erscheinen in FormData und werden mit-gesendet. |
-| setValidity() | Definiert den Validierungszustand (valid/invalid). | Native Browser-Validierung UI wird getriggert; :invalid CSS-Selektoren greifen. |
-| willValidate | Gibt an, ob das Element validiert werden soll. | Konsistenz mit nativen Formularfeldern. |
-| form | Referenz auf das umschließende Formular-Element. | Ermöglicht Zugriff auf Formular-Daten oder -Methoden. |
+| `setFormValue() `| Übermittelt den aktuellen Wert der Komponente an das Formular. | Eigene Komponenten erscheinen in FormData und werden mit-gesendet. |
+| `setValidity()` | Definiert den Validierungszustand (valid/invalid). | Native Browser-Validierung UI wird getriggert; :invalid CSS-Selektoren greifen. |
+| `willValidate` | Gibt an, ob das Element validiert werden soll. | Konsistenz mit nativen Formularfeldern. |
+| `form` | Referenz auf das umschließende Formular-Element. | Ermöglicht Zugriff auf Formular-Daten oder -Methoden. |
 
   
 
