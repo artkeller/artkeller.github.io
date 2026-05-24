@@ -1,9 +1,9 @@
 # Die Evolution der modernen Webplattform
 
-Eine Analyse der HTML-Erweiterungen und Standardisierungsstrategien seit 2018
+> Eine Analyse der HTML-Erweiterungen und Standardisierungsstrategien seit 2018
 
 
-Die Architektur des World Wide Web hat seit dem Jahr 2018 eine fundamentale Transformation durchlaufen, die weit über die bloße Einführung neuer Markierungselemente hinausgeht. Diese Ära ist primär durch den Übergang von statischen Versionszyklen hin zu einem kontinuierlichen Evolutionsmodell, dem sogenannten Living Standard, sowie durch das Bestreben gekennzeichnet, komplexe Benutzeroberflächen-Muster (UI-Patterns) nativ und deklarativ in den Browser zu integrieren. Für Webprogrammierer bedeutet dies eine signifikante Verschiebung der Verantwortlichkeiten: Funktionalitäten, die früher umfangreiche JavaScript-Bibliotheken und komplexe Konfigurationen für barrierefreie Rich Internet Applications (ARIA) erforderten, werden zunehmend durch native HTML-Attribute und spezialisierte Elemente ersetzt.   
+Die Architektur des World Wide Web hat seit dem Jahr 2018 eine fundamentale Transformation durchlaufen, die weit über die bloße Einführung neuer Markierungselemente hinausgeht. Diese Ära ist primär durch den Übergang von statischen Versionszyklen hin zu einem kontinuierlichen Evolutionsmodell, dem sogenannten **Living Standard**, sowie durch das Bestreben gekennzeichnet, komplexe Benutzeroberflächen-Muster (UI-Patterns) nativ und deklarativ in den Browser zu integrieren. Für Webprogrammierer bedeutet dies eine signifikante Verschiebung der Verantwortlichkeiten: Funktionalitäten, die früher umfangreiche JavaScript-Bibliotheken und komplexe Konfigurationen für barrierefreie Rich Internet Applications (ARIA) erforderten, werden zunehmend durch native HTML-Attribute und spezialisierte Elemente ersetzt.   
 
 ## Die strukturelle Neuordnung der Standardisierung und der Living Standard
 
