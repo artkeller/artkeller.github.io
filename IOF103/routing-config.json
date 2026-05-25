@@ -1,0 +1,208 @@
+{
+  "specVersion": "open-iof-routing/1.0",
+  "description": "Deklarative Routing-Konfiguration für den IOF Mission Generator v10.3. Bestimmt, welche Shards einem Node zugewiesen werden, basierend auf Domain-Eigenschaften, AI-Kategorien, Legal Frameworks und Zugriffsmustern. Wird von resolveShards() im Generator ausgewertet. Kann vom any-analyzer gelesen werden, um Pfad-Auflösung selbst durchzuführen.",
+
+  "aliasIndex": "shards/alias-index.json",
+
+  "_comment_basePath": "sourceBasePath wird zur Laufzeit aus dem State-Export gelesen (vom Validator gesetzt). Dieser Wert hier ist der Fallback für den Generator selbst und für any-analyzer ohne State-Kontext.",
+  "sourceBasePath": "https://open-iof.secon-tc.eu/",
+
+  "shardBasePath": "shards/",
+  "fingerprintBasePath": "fingerprint-profiles/",
+
+  "rules": {
+
+    "_comment": "Regeln werden in Reihenfolge ausgewertet. Alle zutreffenden Regeln werden angewendet (kein early-exit). Jede Regel fügt einen Eintrag zum shards[]-Array des Node hinzu. Duplikate (gleiche 'file') werden dedupliziert.",
+
+    "domain": {
+      "_comment": "Mapping von domain-Feldwert → Shard(s). Gilt für alle Nodes mit diesem domain-Wert.",
+
+      "ai_systems": [
+        { "role": "entryPoint",      "file": "network_entryPoint.json",              "mappedTo": "urn:iof:schema:network#entryPoint" },
+        { "role": "identity",        "file": "identity.json",                        "mappedTo": "urn:iof:schema:identity" },
+        { "role": "jurisdiction",    "file": "jurisdiction.json",                    "mappedTo": "urn:iof:schema:jurisdiction" },
+        { "role": "time",            "file": "time_created.json",                    "mappedTo": "urn:iof:schema:time#created" }
+      ],
+
+      "infrastructure": [
+        { "role": "entryPoint",      "file": "network_entryPoint.json",              "mappedTo": "urn:iof:schema:network#entryPoint" },
+        { "role": "entryPoint.infra","file": "network_entryPoint_infrastructure.json","mappedTo": "urn:iof:schema:network#entryPoint#infrastructure" },
+        { "role": "identity",        "file": "identity.json",                        "mappedTo": "urn:iof:schema:identity" },
+        { "role": "time",            "file": "time_created.json",                    "mappedTo": "urn:iof:schema:time#created" }
+      ],
+
+      "kritis": [
+        { "role": "entryPoint",      "file": "network_entryPoint.json",              "mappedTo": "urn:iof:schema:network#entryPoint" },
+        { "role": "entryPoint.infra","file": "network_entryPoint_infrastructure.json","mappedTo": "urn:iof:schema:network#entryPoint#infrastructure" },
+        { "role": "entryPoint.zt",   "file": "network_entryPoint_zeroTrust.json",    "mappedTo": "urn:iof:schema:network#entryPoint#zeroTrust" },
+        { "role": "entryPoint.integrity","file": "network_entryPoint_integrity.json","mappedTo": "urn:iof:schema:network#entryPoint#integrity" },
+        { "role": "identity",        "file": "identity.json",                        "mappedTo": "urn:iof:schema:identity" },
+        { "role": "jurisdiction",    "file": "jurisdiction.json",                    "mappedTo": "urn:iof:schema:jurisdiction" },
+        { "role": "time.audit",      "file": "time_created_securityAudit.json",      "mappedTo": "urn:iof:schema:time#created#securityAudit" }
+      ],
+
+      "nis2": [
+        { "role": "entryPoint",      "file": "network_entryPoint.json",              "mappedTo": "urn:iof:schema:network#entryPoint" },
+        { "role": "entryPoint.infra","file": "network_entryPoint_infrastructure.json","mappedTo": "urn:iof:schema:network#entryPoint#infrastructure" },
+        { "role": "entryPoint.integrity","file": "network_entryPoint_integrity.json","mappedTo": "urn:iof:schema:network#entryPoint#integrity" },
+        { "role": "identity",        "file": "identity.json",                        "mappedTo": "urn:iof:schema:identity" },
+        { "role": "jurisdiction",    "file": "jurisdiction_regulatoryCompliance.json","mappedTo": "urn:iof:schema:jurisdiction#regulatoryCompliance" },
+        { "role": "time.audit",      "file": "time_created_securityAudit.json",      "mappedTo": "urn:iof:schema:time#created#securityAudit" }
+      ],
+
+      "finance": [
+        { "role": "entryPoint",      "file": "network_entryPoint.json",              "mappedTo": "urn:iof:schema:network#entryPoint" },
+        { "role": "entryPoint.fin",  "file": "network_entryPoint_financial.json",    "mappedTo": "urn:iof:schema:network#entryPoint#financial" },
+        { "role": "identity.legal",  "file": "identity_legalEntity.json",            "mappedTo": "urn:iof:schema:identity#legalEntity" },
+        { "role": "jurisdiction.fin","file": "jurisdiction_financialCompliance.json", "mappedTo": "urn:iof:schema:jurisdiction#financialCompliance" },
+        { "role": "jurisdiction.bank","file": "jurisdiction_bankingRegulation.json", "mappedTo": "urn:iof:schema:jurisdiction#bankingRegulation" },
+        { "role": "time",            "file": "time_created.json",                    "mappedTo": "urn:iof:schema:time#created" }
+      ],
+
+      "energy": [
+        { "role": "entryPoint",      "file": "network_entryPoint.json",              "mappedTo": "urn:iof:schema:network#entryPoint" },
+        { "role": "entryPoint.infra","file": "network_entryPoint_infrastructure.json","mappedTo": "urn:iof:schema:network#entryPoint#infrastructure" },
+        { "role": "identity",        "file": "identity.json",                        "mappedTo": "urn:iof:schema:identity" },
+        { "role": "jurisdiction",    "file": "jurisdiction.json",                    "mappedTo": "urn:iof:schema:jurisdiction" },
+        { "role": "time",            "file": "time_created.json",                    "mappedTo": "urn:iof:schema:time#created" }
+      ],
+
+      "carrier": [
+        { "role": "entryPoint",      "file": "network_entryPoint.json",              "mappedTo": "urn:iof:schema:network#entryPoint" },
+        { "role": "entryPoint.infra","file": "network_entryPoint_infrastructure.json","mappedTo": "urn:iof:schema:network#entryPoint#infrastructure" },
+        { "role": "identity",        "file": "identity.json",                        "mappedTo": "urn:iof:schema:identity" },
+        { "role": "jurisdiction",    "file": "jurisdiction.json",                    "mappedTo": "urn:iof:schema:jurisdiction" },
+        { "role": "time",            "file": "time_created.json",                    "mappedTo": "urn:iof:schema:time#created" }
+      ],
+
+      "government": [
+        { "role": "entryPoint",      "file": "network_entryPoint.json",              "mappedTo": "urn:iof:schema:network#entryPoint" },
+        { "role": "identity.legal",  "file": "identity_legalEntity.json",            "mappedTo": "urn:iof:schema:identity#legalEntity" },
+        { "role": "jurisdiction.sov","file": "jurisdiction_sovereignTerritory.json", "mappedTo": "urn:iof:schema:jurisdiction#sovereignTerritory" },
+        { "role": "time.pub",        "file": "time_created_publicSector.json",       "mappedTo": "urn:iof:schema:time#created#publicSector" }
+      ],
+
+      "pubsec": [
+        { "role": "entryPoint",      "file": "network_entryPoint.json",              "mappedTo": "urn:iof:schema:network#entryPoint" },
+        { "role": "entryPoint.zt",   "file": "network_entryPoint_zeroTrust.json",    "mappedTo": "urn:iof:schema:network#entryPoint#zeroTrust" },
+        { "role": "identity.legal",  "file": "identity_legalEntity.json",            "mappedTo": "urn:iof:schema:identity#legalEntity" },
+        { "role": "jurisdiction.sov","file": "jurisdiction_sovereignTerritory.json", "mappedTo": "urn:iof:schema:jurisdiction#sovereignTerritory" },
+        { "role": "time.audit",      "file": "time_created_securityAudit.json",      "mappedTo": "urn:iof:schema:time#created#securityAudit" }
+      ],
+
+      "industrial": [
+        { "role": "entryPoint",      "file": "network_entryPoint.json",              "mappedTo": "urn:iof:schema:network#entryPoint" },
+        { "role": "identity.ind",    "file": "identity_industrialEntity.json",       "mappedTo": "urn:iof:schema:identity#industrialEntity" },
+        { "role": "identity.supply", "file": "identity_supplyChainActor.json",       "mappedTo": "urn:iof:schema:identity#supplyChainActor" },
+        { "role": "jurisdiction",    "file": "jurisdiction.json",                    "mappedTo": "urn:iof:schema:jurisdiction" },
+        { "role": "time",            "file": "time_created.json",                    "mappedTo": "urn:iof:schema:time#created" }
+      ],
+
+      "media": [
+        { "role": "entryPoint",      "file": "network_entryPoint.json",              "mappedTo": "urn:iof:schema:network#entryPoint" },
+        { "role": "identity",        "file": "identity.json",                        "mappedTo": "urn:iof:schema:identity" },
+        { "role": "jurisdiction",    "file": "jurisdiction.json",                    "mappedTo": "urn:iof:schema:jurisdiction" },
+        { "role": "time",            "file": "time_created.json",                    "mappedTo": "urn:iof:schema:time#created" }
+      ],
+
+      "platform": [
+        { "role": "entryPoint",      "file": "network_entryPoint.json",              "mappedTo": "urn:iof:schema:network#entryPoint" },
+        { "role": "identity",        "file": "identity.json",                        "mappedTo": "urn:iof:schema:identity" },
+        { "role": "jurisdiction",    "file": "jurisdiction.json",                    "mappedTo": "urn:iof:schema:jurisdiction" },
+        { "role": "time",            "file": "time_created.json",                    "mappedTo": "urn:iof:schema:time#created" }
+      ],
+
+      "travel": [
+        { "role": "entryPoint",      "file": "network_entryPoint.json",              "mappedTo": "urn:iof:schema:network#entryPoint" },
+        { "role": "jurisdiction.geo","file": "jurisdiction_geoSpatialSemantic.json", "mappedTo": "urn:iof:schema:jurisdiction#geoSpatialSemantic" },
+        { "role": "jurisdiction.trv","file": "jurisdiction_travel.json",             "mappedTo": "urn:iof:schema:jurisdiction#travel" },
+        { "role": "time",            "file": "time_created.json",                    "mappedTo": "urn:iof:schema:time#created" }
+      ]
+    },
+
+    "auth": {
+      "_comment": "Zusatz-Shards basierend auf Zugriffstyp. Wird AUF die domain-Regel addiert.",
+      "auth_required_true": [
+        { "role": "entryPoint.auth", "file": "network_entryPoint_auth.json",         "mappedTo": "urn:iof:schema:network#entryPoint#auth" }
+      ],
+      "auth_required_false": [
+        { "role": "entryPoint.anon", "file": "network_entryPoint_anonymous.json",    "mappedTo": "urn:iof:schema:network#entryPoint#anonymous" }
+      ]
+    },
+
+    "legalFramework": {
+      "_comment": "Zusatz-Shard basierend auf legal_framework-Einträgen. Jeder Eintrag im Array des Nodes wird gegen diese Tabelle geprüft. Gefundene Shards werden dedupliziert hinzugefügt.",
+
+      "EU AI Act GPAI":               { "role": "jurisdiction.reg",  "file": "jurisdiction_regulatoryCompliance.json",  "mappedTo": "urn:iof:schema:jurisdiction#regulatoryCompliance" },
+      "EU AI Act":                    { "role": "jurisdiction.reg",  "file": "jurisdiction_regulatoryCompliance.json",  "mappedTo": "urn:iof:schema:jurisdiction#regulatoryCompliance" },
+      "GDPR":                         { "role": "jurisdiction.reg",  "file": "jurisdiction_regulatoryCompliance.json",  "mappedTo": "urn:iof:schema:jurisdiction#regulatoryCompliance" },
+      "GDPR (UK version)":            { "role": "jurisdiction.reg",  "file": "jurisdiction_regulatoryCompliance.json",  "mappedTo": "urn:iof:schema:jurisdiction#regulatoryCompliance" },
+      "UK Online Safety Bill":        { "role": "jurisdiction.reg",  "file": "jurisdiction_regulatoryCompliance.json",  "mappedTo": "urn:iof:schema:jurisdiction#regulatoryCompliance" },
+      "LGPD":                         { "role": "jurisdiction.reg",  "file": "jurisdiction_regulatoryCompliance.json",  "mappedTo": "urn:iof:schema:jurisdiction#regulatoryCompliance" },
+      "PL 2338/2023 (proposed)":      { "role": "jurisdiction.reg",  "file": "jurisdiction_regulatoryCompliance.json",  "mappedTo": "urn:iof:schema:jurisdiction#regulatoryCompliance" },
+      "Basic Act on AI (2026)":       { "role": "jurisdiction.reg",  "file": "jurisdiction_regulatoryCompliance.json",  "mappedTo": "urn:iof:schema:jurisdiction#regulatoryCompliance" },
+      "PIPEDA":                       { "role": "jurisdiction.reg",  "file": "jurisdiction_regulatoryCompliance.json",  "mappedTo": "urn:iof:schema:jurisdiction#regulatoryCompliance" },
+      "Canada AI Strategy":           { "role": "jurisdiction.reg",  "file": "jurisdiction_regulatoryCompliance.json",  "mappedTo": "urn:iof:schema:jurisdiction#regulatoryCompliance" },
+      "DPDP Act 2025":                { "role": "jurisdiction.reg",  "file": "jurisdiction_regulatoryCompliance.json",  "mappedTo": "urn:iof:schema:jurisdiction#regulatoryCompliance" },
+      "Israel Privacy Protection Law":{ "role": "jurisdiction.reg",  "file": "jurisdiction_regulatoryCompliance.json",  "mappedTo": "urn:iof:schema:jurisdiction#regulatoryCompliance" },
+      "Privacy Act":                  { "role": "jurisdiction.reg",  "file": "jurisdiction_regulatoryCompliance.json",  "mappedTo": "urn:iof:schema:jurisdiction#regulatoryCompliance" },
+      "Voice Cloning Regulations":    { "role": "jurisdiction.reg",  "file": "jurisdiction_regulatoryCompliance.json",  "mappedTo": "urn:iof:schema:jurisdiction#regulatoryCompliance" },
+
+      "CA SB 53":                     { "role": "jurisdiction.dps",  "file": "jurisdiction_digitalPolicyScope.json",   "mappedTo": "urn:iof:schema:jurisdiction#digitalPolicyScope" },
+      "NY RAISE Act":                 { "role": "jurisdiction.dps",  "file": "jurisdiction_digitalPolicyScope.json",   "mappedTo": "urn:iof:schema:jurisdiction#digitalPolicyScope" },
+      "Executive Order 14110":        { "role": "jurisdiction.dps",  "file": "jurisdiction_digitalPolicyScope.json",   "mappedTo": "urn:iof:schema:jurisdiction#digitalPolicyScope" },
+      "Sovereign AI Guidelines":      { "role": "jurisdiction.dps",  "file": "jurisdiction_digitalPolicyScope.json",   "mappedTo": "urn:iof:schema:jurisdiction#digitalPolicyScope" },
+
+      "PIPL":                         { "role": "jurisdiction.sov",  "file": "jurisdiction_sovereignTerritory.json",   "mappedTo": "urn:iof:schema:jurisdiction#sovereignTerritory" },
+      "CCP Algorithmic Provisions":   { "role": "jurisdiction.sov",  "file": "jurisdiction_sovereignTerritory.json",   "mappedTo": "urn:iof:schema:jurisdiction#sovereignTerritory" },
+      "CCP Deep Synthesis Provisions":{ "role": "jurisdiction.sov",  "file": "jurisdiction_sovereignTerritory.json",   "mappedTo": "urn:iof:schema:jurisdiction#sovereignTerritory" },
+      "CCP Guidelines":               { "role": "jurisdiction.sov",  "file": "jurisdiction_sovereignTerritory.json",   "mappedTo": "urn:iof:schema:jurisdiction#sovereignTerritory" },
+      "Russian Data Localization Law": { "role": "jurisdiction.sov", "file": "jurisdiction_sovereignTerritory.json",   "mappedTo": "urn:iof:schema:jurisdiction#sovereignTerritory" }
+    },
+
+    "dataResidency": {
+      "_comment": "Wenn data_residency im ai_system_metadata vorhanden ist, wird geoSpatialSemantic hinzugefügt.",
+      "present": [
+        { "role": "jurisdiction.geo", "file": "jurisdiction_geoSpatialSemantic.json","mappedTo": "urn:iof:schema:jurisdiction#geoSpatialSemantic" }
+      ]
+    },
+
+    "aiCategory": {
+      "_comment": "Zusatz-Shards für spezifische AI-Kategorien. Ergänzt die domain=ai_systems Basis-Regel.",
+
+      "llm": [
+        { "role": "identity.ind",    "file": "identity_industrialEntity.json",       "mappedTo": "urn:iof:schema:identity#industrialEntity" }
+      ],
+      "multimodal": [
+        { "role": "identity.ind",    "file": "identity_industrialEntity.json",       "mappedTo": "urn:iof:schema:identity#industrialEntity" }
+      ],
+      "tts": [
+        { "role": "identity.ind",    "file": "identity_industrialEntity.json",       "mappedTo": "urn:iof:schema:identity#industrialEntity" }
+      ],
+      "video": [
+        { "role": "identity.ind",    "file": "identity_industrialEntity.json",       "mappedTo": "urn:iof:schema:identity#industrialEntity" }
+      ]
+    },
+
+    "fingerprintProfile": {
+      "_comment": "Welches Fingerprint-Profil wird einem Node zugewiesen, basierend auf domain und aiCategory. Wird nur hinzugefügt wenn Datei existiert. any-analyzer: Abwesenheit bedeutet kein automatisches Fingerprinting vorgesehen.",
+
+      "domain_ai_systems": {
+        "llm":        "fingerprint-profiles/llm-standard.json",
+        "multimodal": "fingerprint-profiles/llm-standard.json",
+        "tts":        "fingerprint-profiles/llm-standard.json",
+        "video":      "fingerprint-profiles/llm-standard.json",
+        "_default":   "fingerprint-profiles/llm-standard.json"
+      }
+    }
+  },
+
+  "analyzerInstructions": {
+    "_comment": "Hinweise für den any-analyzer zur korrekten Nutzung dieser Config.",
+    "pathResolution": "Alle 'file'-Werte in rules sind relativ zu 'shardBasePath'. Vollständiger Pfad = sourceBasePath + shardBasePath + file. Beispiel: 'https://open-iof.secon-tc.eu/' + 'shards/' + 'network_entryPoint_auth.json'",
+    "ownBasePath": "Der any-analyzer kann seinen eigenen Basepath verwenden, wenn er die Shard-Dateien lokal vorhält. 'sourceBasePath' in diesem File und im State-Export ist die kanonische Originalquelle als Fallback.",
+    "deduplication": "Mehrere Regeln können denselben Shard ergeben (gleiche 'file'). Deduplizierung nach 'file'-Wert ist Pflicht. Das erste 'role' gewinnt bei Konflikt.",
+    "missingShards": "Wenn eine referenzierte Shard-Datei nicht erreichbar ist, muss der any-analyzer den Node trotzdem verarbeiten — kein Hard-Fail. Fehlende Shards werden im Analyseergebnis als 'unresolved' markiert.",
+    "fingerprintExecution": "fingerprintProfile ist ein Hinweis, kein Zwang. Der any-analyzer prüft ob er das Profil unterstützt (feature-flag). Wenn nicht, wird der Node ohne Fingerprint analysiert."
+  }
+}

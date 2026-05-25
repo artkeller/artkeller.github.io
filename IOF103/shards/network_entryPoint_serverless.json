@@ -1,0 +1,16 @@
+{
+  "mappedTo": "urn:iof:schema:network#entryPoint#serverless",
+  "definitions": [
+    {
+      "source": "AWS API Gateway / OpenAPI 3.0",
+      "context": "Serverless / API Management",
+      "rawField": "x-amazon-apigateway-endpoint-configuration.types",
+      "aliases": [
+        "EdgeOptimized",
+        "REST_API_ID",
+        "Regional",
+        "Private"
+      ]
+    }
+  ]
+}

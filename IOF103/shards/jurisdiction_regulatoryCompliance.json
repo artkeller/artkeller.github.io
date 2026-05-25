@@ -1,0 +1,15 @@
+{
+  "mappedTo": "urn:iof:schema:jurisdiction#regulatoryCompliance",
+  "definitions": [
+    {
+      "source": "GDPR (Recital 39) / ePrivacy",
+      "context": "EU Data Protection Law",
+      "rawField": "MainEstablishment",
+      "aliases": [
+        "DataProtectionOfficerJurisdiction",
+        "LeadSupervisoryAuthority",
+        "OneStopShop"
+      ]
+    }
+  ]
+}

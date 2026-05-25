@@ -1,0 +1,15 @@
+{
+  "mappedTo": "urn:iof:schema:identity#decentralizedIdentifier",
+  "definitions": [
+    {
+      "source": "W3C DID Core Specification",
+      "context": "Decentralized Identity / Blockchain",
+      "rawField": "did:example:123456789abcdefghi",
+      "aliases": [
+        "DID",
+        "DecentralizedID",
+        "VerifiableCredentialSubject"
+      ]
+    }
+  ]
+}

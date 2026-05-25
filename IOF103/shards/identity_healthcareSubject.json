@@ -1,0 +1,16 @@
+{
+  "mappedTo": "urn:iof:schema:identity#healthcareSubject",
+  "definitions": [
+    {
+      "source": "HL7 FHIR (Patient Resource)",
+      "context": "Healthcare / IoT Medical Sensors",
+      "rawField": "identifier",
+      "aliases": [
+        "MRN",
+        "SSN",
+        "NHSNumber",
+        "MedicalRecordNumber"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "mappedTo": "urn:iof:schema:identity#legalEntity",
+  "definitions": [
+    {
+      "source": "ISO 20022 (pain.001)",
+      "context": "International Banking / SWIFT",
+      "rawField": "InitgPty/Nm",
+      "aliases": [
+        "DebtorName",
+        "SenderName",
+        "PaymentInitiatorName"
+      ]
+    }
+  ]
+}

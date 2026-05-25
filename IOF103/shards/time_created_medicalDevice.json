@@ -1,0 +1,15 @@
+{
+  "mappedTo": "urn:iof:schema:time#created#medicalDevice",
+  "definitions": [
+    {
+      "source": "IEEE 11073 (Personal Health Devices)",
+      "context": "Medical IoT",
+      "rawField": "MDS_TIME_ABS.adjustment.timeStamp",
+      "aliases": [
+        "DeviceTime",
+        "TelemetryTimestamp",
+        "SensorReadTime"
+      ]
+    }
+  ]
+}

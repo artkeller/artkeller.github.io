@@ -1,0 +1,17 @@
+{
+  "mappedTo": "urn:iof:schema:jurisdiction#geoSpatialTelemetry",
+  "definitions": [
+    {
+      "source": "OGC SensorThings API",
+      "context": "IoT / Environmental Telemetry",
+      "rawField": "Thing.properties.location.coordinates",
+      "aliases": [
+        "EPSG4326",
+        "Lon",
+        "Alt",
+        "WGS84",
+        "Lat"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "mappedTo": "urn:iof:schema:time#created#securityAudit",
+  "definitions": [
+    {
+      "source": "NIST SP 800-53 (AU-3)",
+      "context": "US Federal Security / Defense",
+      "rawField": "auditRecord.timeStamp",
+      "aliases": [
+        "SecurityEventTime",
+        "AuditTrailTime",
+        "NonRepudiationTimestamp"
+      ]
+    }
+  ]
+}

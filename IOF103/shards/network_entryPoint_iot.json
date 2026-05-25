@@ -1,0 +1,16 @@
+{
+  "mappedTo": "urn:iof:schema:network#entryPoint#iot",
+  "definitions": [
+    {
+      "source": "MQTT 5.0 (CONNECT Packet)",
+      "context": "IoT / Lightweight Messaging",
+      "rawField": "ClientIdentifier",
+      "aliases": [
+        "MQTTClientID",
+        "BrokerAddress",
+        "WebSocketURI",
+        "TopicRoot"
+      ]
+    }
+  ]
+}

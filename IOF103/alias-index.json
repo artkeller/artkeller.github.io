@@ -1,0 +1,646 @@
+{
+  "issuer": [
+    "identity.json",
+    "urn:iof:schema:identity"
+  ],
+  "provider": [
+    "identity.json",
+    "urn:iof:schema:identity"
+  ],
+  "corporate_entity": [
+    "identity.json",
+    "urn:iof:schema:identity"
+  ],
+  "owner": [
+    "identity.json",
+    "urn:iof:schema:identity"
+  ],
+  "legalName": [
+    "identity.json",
+    "urn:iof:schema:identity"
+  ],
+  "Organization": [
+    "identity.json",
+    "urn:iof:schema:identity"
+  ],
+  "Agent": [
+    "identity.json",
+    "urn:iof:schema:identity"
+  ],
+  "name": [
+    "identity.json",
+    "urn:iof:schema:identity"
+  ],
+  "country": [
+    "jurisdiction.json",
+    "urn:iof:schema:jurisdiction"
+  ],
+  "legalJurisdiction": [
+    "jurisdiction.json",
+    "urn:iof:schema:jurisdiction"
+  ],
+  "territory": [
+    "jurisdiction.json",
+    "urn:iof:schema:jurisdiction"
+  ],
+  "spatialCoverage": [
+    "jurisdiction.json",
+    "urn:iof:schema:jurisdiction"
+  ],
+  "target_region": [
+    "jurisdiction.json",
+    "urn:iof:schema:jurisdiction"
+  ],
+  "jurisdiction": [
+    "jurisdiction.json",
+    "urn:iof:schema:jurisdiction"
+  ],
+  "entryPoint": [
+    "network_entryPoint.json",
+    "urn:iof:schema:network#entryPoint"
+  ],
+  "url": [
+    "network_entryPoint.json",
+    "urn:iof:schema:network#entryPoint"
+  ],
+  "endpoint": [
+    "network_entryPoint.json",
+    "urn:iof:schema:network#entryPoint"
+  ],
+  "apiUrl": [
+    "network_entryPoint.json",
+    "urn:iof:schema:network#entryPoint"
+  ],
+  "targetProduct": [
+    "network_entryPoint.json",
+    "urn:iof:schema:network#entryPoint"
+  ],
+  "target": [
+    "network_entryPoint.json",
+    "urn:iof:schema:network#entryPoint"
+  ],
+  "validFrom": [
+    "time_created.json",
+    "urn:iof:schema:time#created"
+  ],
+  "datePublished": [
+    "time_created.json",
+    "urn:iof:schema:time#created"
+  ],
+  "timestamp": [
+    "time_created.json",
+    "urn:iof:schema:time#created"
+  ],
+  "created": [
+    "time_created.json",
+    "urn:iof:schema:time#created"
+  ],
+  "issuedAt": [
+    "time_created.json",
+    "urn:iof:schema:time#created"
+  ],
+  "endedAtTime": [
+    "time_created.json",
+    "urn:iof:schema:time#created"
+  ],
+  "startedAtTime": [
+    "time_created.json",
+    "urn:iof:schema:time#created"
+  ],
+  "testedAt": [
+    "time_created.json",
+    "urn:iof:schema:time#created"
+  ],
+  "gtin": [
+    "identity.json",
+    "urn:iof:schema:identity"
+  ],
+  "ean": [
+    "identity.json",
+    "urn:iof:schema:identity"
+  ],
+  "sku": [
+    "identity.json",
+    "urn:iof:schema:identity"
+  ],
+  "serialNumber": [
+    "identity.json",
+    "urn:iof:schema:identity"
+  ],
+  "id": [
+    "identity.json",
+    "urn:iof:schema:identity"
+  ],
+  "isbn": [
+    "identity.json",
+    "urn:iof:schema:identity"
+  ],
+  "upc": [
+    "identity.json",
+    "urn:iof:schema:identity"
+  ],
+  "pkey": [
+    "identity.json",
+    "urn:iof:schema:identity"
+  ],
+  "SenderName": [
+    "identity_legalEntity.json",
+    "urn:iof:schema:identity#legalEntity"
+  ],
+  "PaymentInitiatorName": [
+    "identity_legalEntity.json",
+    "urn:iof:schema:identity#legalEntity"
+  ],
+  "DebtorName": [
+    "identity_legalEntity.json",
+    "urn:iof:schema:identity#legalEntity"
+  ],
+  "DID": [
+    "identity_decentralizedIdentifier.json",
+    "urn:iof:schema:identity#decentralizedIdentifier"
+  ],
+  "VerifiableCredentialSubject": [
+    "identity_decentralizedIdentifier.json",
+    "urn:iof:schema:identity#decentralizedIdentifier"
+  ],
+  "DecentralizedID": [
+    "identity_decentralizedIdentifier.json",
+    "urn:iof:schema:identity#decentralizedIdentifier"
+  ],
+  "MRN": [
+    "identity_healthcareSubject.json",
+    "urn:iof:schema:identity#healthcareSubject"
+  ],
+  "MedicalRecordNumber": [
+    "identity_healthcareSubject.json",
+    "urn:iof:schema:identity#healthcareSubject"
+  ],
+  "NHSNumber": [
+    "identity_healthcareSubject.json",
+    "urn:iof:schema:identity#healthcareSubject"
+  ],
+  "SSN": [
+    "identity_healthcareSubject.json",
+    "urn:iof:schema:identity#healthcareSubject"
+  ],
+  "LegalName": [
+    "identity_industrialEntity.json",
+    "urn:iof:schema:identity#industrialEntity"
+  ],
+  "CompanyRegistrationName": [
+    "identity_industrialEntity.json",
+    "urn:iof:schema:identity#industrialEntity"
+  ],
+  "TradingName": [
+    "identity_industrialEntity.json",
+    "urn:iof:schema:identity#industrialEntity"
+  ],
+  "SIC": [
+    "identity_supplyChainActor.json",
+    "urn:iof:schema:identity#supplyChainActor"
+  ],
+  "GLN": [
+    "identity_supplyChainActor.json",
+    "urn:iof:schema:identity#supplyChainActor"
+  ],
+  "NAICS": [
+    "identity_supplyChainActor.json",
+    "urn:iof:schema:identity#supplyChainActor"
+  ],
+  "VATID": [
+    "identity_supplyChainActor.json",
+    "urn:iof:schema:identity#supplyChainActor"
+  ],
+  "DUNS": [
+    "identity_supplyChainActor.json",
+    "urn:iof:schema:identity#supplyChainActor"
+  ],
+  "governedBy": [
+    "jurisdiction.json",
+    "urn:iof:schema:jurisdiction"
+  ],
+  "applicableJurisdiction": [
+    "jurisdiction.json",
+    "urn:iof:schema:jurisdiction"
+  ],
+  "StateCode": [
+    "jurisdiction_sovereignTerritory.json",
+    "urn:iof:schema:jurisdiction#sovereignTerritory"
+  ],
+  "ISO3166Alpha3": [
+    "jurisdiction_sovereignTerritory.json",
+    "urn:iof:schema:jurisdiction#sovereignTerritory"
+  ],
+  "CountrySubdivisionCode": [
+    "jurisdiction_sovereignTerritory.json",
+    "urn:iof:schema:jurisdiction#sovereignTerritory"
+  ],
+  "ISO3166Alpha2": [
+    "jurisdiction_sovereignTerritory.json",
+    "urn:iof:schema:jurisdiction#sovereignTerritory"
+  ],
+  "GeoFence": [
+    "jurisdiction_digitalPolicyScope.json",
+    "urn:iof:schema:jurisdiction#digitalPolicyScope"
+  ],
+  "Territory": [
+    "jurisdiction_digitalPolicyScope.json",
+    "urn:iof:schema:jurisdiction#digitalPolicyScope"
+  ],
+  "SpatialConstraint": [
+    "jurisdiction_digitalPolicyScope.json",
+    "urn:iof:schema:jurisdiction#digitalPolicyScope"
+  ],
+  "AssetScope": [
+    "jurisdiction_digitalPolicyScope.json",
+    "urn:iof:schema:jurisdiction#digitalPolicyScope"
+  ],
+  "DataProtectionOfficerJurisdiction": [
+    "jurisdiction_regulatoryCompliance.json",
+    "urn:iof:schema:jurisdiction#regulatoryCompliance"
+  ],
+  "LeadSupervisoryAuthority": [
+    "jurisdiction_regulatoryCompliance.json",
+    "urn:iof:schema:jurisdiction#regulatoryCompliance"
+  ],
+  "OneStopShop": [
+    "jurisdiction_regulatoryCompliance.json",
+    "urn:iof:schema:jurisdiction#regulatoryCompliance"
+  ],
+  "TaxResidency": [
+    "jurisdiction_financialCompliance.json",
+    "urn:iof:schema:jurisdiction#financialCompliance"
+  ],
+  "SanctionsListCountry": [
+    "jurisdiction_financialCompliance.json",
+    "urn:iof:schema:jurisdiction#financialCompliance"
+  ],
+  "RiskJurisdiction": [
+    "jurisdiction_financialCompliance.json",
+    "urn:iof:schema:jurisdiction#financialCompliance"
+  ],
+  "IssuerDomain": [
+    "jurisdiction_cryptographicJurisdiction.json",
+    "urn:iof:schema:jurisdiction#cryptographicJurisdiction"
+  ],
+  "CountryName": [
+    "jurisdiction_cryptographicJurisdiction.json",
+    "urn:iof:schema:jurisdiction#cryptographicJurisdiction"
+  ],
+  "O": [
+    "jurisdiction_cryptographicJurisdiction.json",
+    "urn:iof:schema:jurisdiction#cryptographicJurisdiction"
+  ],
+  "Lat": [
+    "jurisdiction_geoSpatialTelemetry.json",
+    "urn:iof:schema:jurisdiction#geoSpatialTelemetry"
+  ],
+  "Lon": [
+    "jurisdiction_geoSpatialTelemetry.json",
+    "urn:iof:schema:jurisdiction#geoSpatialTelemetry"
+  ],
+  "WGS84": [
+    "jurisdiction_geoSpatialTelemetry.json",
+    "urn:iof:schema:jurisdiction#geoSpatialTelemetry"
+  ],
+  "EPSG4326": [
+    "jurisdiction_geoSpatialTelemetry.json",
+    "urn:iof:schema:jurisdiction#geoSpatialTelemetry"
+  ],
+  "Alt": [
+    "jurisdiction_geoSpatialTelemetry.json",
+    "urn:iof:schema:jurisdiction#geoSpatialTelemetry"
+  ],
+  "RegistrationDate": [
+    "time_created.json",
+    "urn:iof:schema:time#created"
+  ],
+  "CreationDate": [
+    "time_created.json",
+    "urn:iof:schema:time#created"
+  ],
+  "OriginationDate": [
+    "time_created.json",
+    "urn:iof:schema:time#created"
+  ],
+  "GenerationTime": [
+    "time_created_provenance.json",
+    "urn:iof:schema:time#created#provenance"
+  ],
+  "EventTimestamp": [
+    "time_created_provenance.json",
+    "urn:iof:schema:time#created#provenance"
+  ],
+  "LogCreationTime": [
+    "time_created_provenance.json",
+    "urn:iof:schema:time#created#provenance"
+  ],
+  "EpochTimestamp": [
+    "time_created_iso8601.json",
+    "urn:iof:schema:time#created#iso8601"
+  ],
+  "ZuluTime": [
+    "time_created_iso8601.json",
+    "urn:iof:schema:time#created#iso8601"
+  ],
+  "UTC": [
+    "time_created_iso8601.json",
+    "urn:iof:schema:time#created#iso8601"
+  ],
+  "GMT": [
+    "time_created_iso8601.json",
+    "urn:iof:schema:time#created#iso8601"
+  ],
+  "AuditTrailTime": [
+    "time_created_securityAudit.json",
+    "urn:iof:schema:time#created#securityAudit"
+  ],
+  "NonRepudiationTimestamp": [
+    "time_created_securityAudit.json",
+    "urn:iof:schema:time#created#securityAudit"
+  ],
+  "SecurityEventTime": [
+    "time_created_securityAudit.json",
+    "urn:iof:schema:time#created#securityAudit"
+  ],
+  "VisitStart": [
+    "time_created_clinical.json",
+    "urn:iof:schema:time#created#clinical"
+  ],
+  "AdmissionTime": [
+    "time_created_clinical.json",
+    "urn:iof:schema:time#created#clinical"
+  ],
+  "TreatmentStartDate": [
+    "time_created_clinical.json",
+    "urn:iof:schema:time#created#clinical"
+  ],
+  "ReleaseDate": [
+    "time_created_publicSector.json",
+    "urn:iof:schema:time#created#publicSector"
+  ],
+  "GovernmentDataIssuance": [
+    "time_created_publicSector.json",
+    "urn:iof:schema:time#created#publicSector"
+  ],
+  "PublicationDate": [
+    "time_created_publicSector.json",
+    "urn:iof:schema:time#created#publicSector"
+  ],
+  "action": [
+    "network_entryPoint.json",
+    "urn:iof:schema:network#entryPoint"
+  ],
+  "loginUrl": [
+    "network_entryPoint.json",
+    "urn:iof:schema:network#entryPoint"
+  ],
+  "startUrl": [
+    "network_entryPoint.json",
+    "urn:iof:schema:network#entryPoint"
+  ],
+  "ClusterVirtualIP": [
+    "network_entryPoint_k8s.json",
+    "urn:iof:schema:network#entryPoint#k8s"
+  ],
+  "InternalEndpoint": [
+    "network_entryPoint_k8s.json",
+    "urn:iof:schema:network#entryPoint#k8s"
+  ],
+  "ServiceIP": [
+    "network_entryPoint_k8s.json",
+    "urn:iof:schema:network#entryPoint#k8s"
+  ],
+  "LoadBalancerIP": [
+    "network_entryPoint_k8s.json",
+    "urn:iof:schema:network#entryPoint#k8s"
+  ],
+  "EdgeOptimized": [
+    "network_entryPoint_serverless.json",
+    "urn:iof:schema:network#entryPoint#serverless"
+  ],
+  "Private": [
+    "network_entryPoint_serverless.json",
+    "urn:iof:schema:network#entryPoint#serverless"
+  ],
+  "REST_API_ID": [
+    "network_entryPoint_serverless.json",
+    "urn:iof:schema:network#entryPoint#serverless"
+  ],
+  "Regional": [
+    "network_entryPoint_serverless.json",
+    "urn:iof:schema:network#entryPoint#serverless"
+  ],
+  "TopicRoot": [
+    "network_entryPoint_iot.json",
+    "urn:iof:schema:network#entryPoint#iot"
+  ],
+  "MQTTClientID": [
+    "network_entryPoint_iot.json",
+    "urn:iof:schema:network#entryPoint#iot"
+  ],
+  "BrokerAddress": [
+    "network_entryPoint_iot.json",
+    "urn:iof:schema:network#entryPoint#iot"
+  ],
+  "WebSocketURI": [
+    "network_entryPoint_iot.json",
+    "urn:iof:schema:network#entryPoint#iot"
+  ],
+  "IntroPoint": [
+    "network_entryPoint_anonymous.json",
+    "urn:iof:schema:network#entryPoint#anonymous"
+  ],
+  "HiddenServiceURL": [
+    "network_entryPoint_anonymous.json",
+    "urn:iof:schema:network#entryPoint#anonymous"
+  ],
+  "RendezvousPoint": [
+    "network_entryPoint_anonymous.json",
+    "urn:iof:schema:network#entryPoint#anonymous"
+  ],
+  "Gateway": [
+    "network_entryPoint_zeroTrust.json",
+    "urn:iof:schema:network#entryPoint#zeroTrust"
+  ],
+  "MicrosegmentationGateway": [
+    "network_entryPoint_zeroTrust.json",
+    "urn:iof:schema:network#entryPoint#zeroTrust"
+  ],
+  "FirewallRule": [
+    "network_entryPoint_zeroTrust.json",
+    "urn:iof:schema:network#entryPoint#zeroTrust"
+  ],
+  "Proxy": [
+    "network_entryPoint_zeroTrust.json",
+    "urn:iof:schema:network#entryPoint#zeroTrust"
+  ],
+  "SWIFTBIC": [
+    "network_entryPoint_financial.json",
+    "urn:iof:schema:network#entryPoint#financial"
+  ],
+  "BankIdentifierCode": [
+    "network_entryPoint_financial.json",
+    "urn:iof:schema:network#entryPoint#financial"
+  ],
+  "FinancialRoutingGateway": [
+    "network_entryPoint_financial.json",
+    "urn:iof:schema:network#entryPoint#financial"
+  ],
+  "ManagementIP": [
+    "network_entryPoint_infrastructure.json",
+    "urn:iof:schema:network#entryPoint#infrastructure"
+  ],
+  "NetworkNode": [
+    "network_entryPoint_infrastructure.json",
+    "urn:iof:schema:network#entryPoint#infrastructure"
+  ],
+  "PortID": [
+    "network_entryPoint_infrastructure.json",
+    "urn:iof:schema:network#entryPoint#infrastructure"
+  ],
+  "InterfaceIndex": [
+    "network_entryPoint_infrastructure.json",
+    "urn:iof:schema:network#entryPoint#infrastructure"
+  ],
+  "Checksum": [
+    "network_entryPoint_integrity.json",
+    "urn:iof:schema:network#entryPoint#integrity"
+  ],
+  "ContentVerification": [
+    "network_entryPoint_integrity.json",
+    "urn:iof:schema:network#entryPoint#integrity"
+  ],
+  "SRIHash": [
+    "network_entryPoint_integrity.json",
+    "urn:iof:schema:network#entryPoint#integrity"
+  ],
+  "DateAccepted": [
+    "time_created_archival.json",
+    "urn:iof:schema:time#created#archival"
+  ],
+  "DateCreated": [
+    "time_created_archival.json",
+    "urn:iof:schema:time#created#archival"
+  ],
+  "DateSubmitted": [
+    "time_created_archival.json",
+    "urn:iof:schema:time#created#archival"
+  ],
+  "DateCopyrighted": [
+    "time_created_archival.json",
+    "urn:iof:schema:time#created#archival"
+  ],
+  "HDWalletPath": [
+    "identity_cryptoWallet.json",
+    "urn:iof:schema:identity#cryptoWallet"
+  ],
+  "DerivationPath": [
+    "identity_cryptoWallet.json",
+    "urn:iof:schema:identity#cryptoWallet"
+  ],
+  "AccountIndex": [
+    "identity_cryptoWallet.json",
+    "urn:iof:schema:identity#cryptoWallet"
+  ],
+  "DepartureAirport": [
+    "jurisdiction_travel.json",
+    "urn:iof:schema:jurisdiction#travel"
+  ],
+  "JurisdictionOfDeparture": [
+    "jurisdiction_travel.json",
+    "urn:iof:schema:jurisdiction#travel"
+  ],
+  "OriginCity": [
+    "jurisdiction_travel.json",
+    "urn:iof:schema:jurisdiction#travel"
+  ],
+  "GML": [
+    "jurisdiction_geoSpatialSemantic.json",
+    "urn:iof:schema:jurisdiction#geoSpatialSemantic"
+  ],
+  "Geometry": [
+    "jurisdiction_geoSpatialSemantic.json",
+    "urn:iof:schema:jurisdiction#geoSpatialSemantic"
+  ],
+  "WKT": [
+    "jurisdiction_geoSpatialSemantic.json",
+    "urn:iof:schema:jurisdiction#geoSpatialSemantic"
+  ],
+  "SpatialReferenceSystem": [
+    "jurisdiction_geoSpatialSemantic.json",
+    "urn:iof:schema:jurisdiction#geoSpatialSemantic"
+  ],
+  "LocationCode": [
+    "jurisdiction_tradeLocation.json",
+    "urn:iof:schema:jurisdiction#tradeLocation"
+  ],
+  "UNLocationCode": [
+    "jurisdiction_tradeLocation.json",
+    "urn:iof:schema:jurisdiction#tradeLocation"
+  ],
+  "PortCode": [
+    "jurisdiction_tradeLocation.json",
+    "urn:iof:schema:jurisdiction#tradeLocation"
+  ],
+  "SensorReadTime": [
+    "time_created_medicalDevice.json",
+    "urn:iof:schema:time#created#medicalDevice"
+  ],
+  "DeviceTime": [
+    "time_created_medicalDevice.json",
+    "urn:iof:schema:time#created#medicalDevice"
+  ],
+  "TelemetryTimestamp": [
+    "time_created_medicalDevice.json",
+    "urn:iof:schema:time#created#medicalDevice"
+  ],
+  "HoursOfOperation": [
+    "time_created_vehicleTelemetry.json",
+    "urn:iof:schema:time#created#vehicleTelemetry"
+  ],
+  "EngineRuntime": [
+    "time_created_vehicleTelemetry.json",
+    "urn:iof:schema:time#created#vehicleTelemetry"
+  ],
+  "Odometer": [
+    "time_created_vehicleTelemetry.json",
+    "urn:iof:schema:time#created#vehicleTelemetry"
+  ],
+  "AuthOrigin": [
+    "network_entryPoint_auth.json",
+    "urn:iof:schema:network#entryPoint#auth"
+  ],
+  "RelyingPartyID": [
+    "network_entryPoint_auth.json",
+    "urn:iof:schema:network#entryPoint#auth"
+  ],
+  "EffectiveDomain": [
+    "network_entryPoint_auth.json",
+    "urn:iof:schema:network#entryPoint#auth"
+  ],
+  "RegisteredOffice": [
+    "jurisdiction_bankingRegulation.json",
+    "urn:iof:schema:jurisdiction#bankingRegulation"
+  ],
+  "DomicileCountry": [
+    "jurisdiction_bankingRegulation.json",
+    "urn:iof:schema:jurisdiction#bankingRegulation"
+  ],
+  "HeadOfficeCountry": [
+    "jurisdiction_bankingRegulation.json",
+    "urn:iof:schema:jurisdiction#bankingRegulation"
+  ],
+  "EdgeAppURL": [
+    "network_entryPoint_edgeComputing.json",
+    "urn:iof:schema:network#entryPoint#edgeComputing"
+  ],
+  "LocalBreakoutPoint": [
+    "network_entryPoint_edgeComputing.json",
+    "urn:iof:schema:network#entryPoint#edgeComputing"
+  ],
+  "MECHost": [
+    "network_entryPoint_edgeComputing.json",
+    "urn:iof:schema:network#entryPoint#edgeComputing"
+  ]
+}
