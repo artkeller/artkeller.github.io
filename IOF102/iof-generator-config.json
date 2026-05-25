@@ -1,7 +1,7 @@
 {
   "specVersion": "open-iof-config/1.0",
   "tool": "IOF Mission Generator",
-  "version": "10.2.0",
+  "version": "10.2.2",
   "authority": {
     "organisation": "secon trust consult",
     "namespaceAuthority": "open-iof.secon-tc.eu",
