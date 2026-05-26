@@ -244,7 +244,7 @@ pre.out{font-family:'SF Mono','Cascadia Code','Fira Code',monospace;font-size:va
 
 /* ═══ CONFIG + STATE ═══════════════════════════════════════════ */
 const LS_NS  = 'iof-ns-pairs';
-const LS_CFG = 'iof-gen-config';
+const LS_CFG = 'iof-gen-config-v103';  // bumped v10.3 — forces cache invalidation
 let CFG  = null;   // loaded from iof-generator-config.json
 let STATE = null;
 let MISSION = null;
@@ -537,89 +537,43 @@ function buildCtx(){
 }
 
 /* ── Shard Resolver ─────────────────────────────────────────── */
-/**
- * resolveShards(node, routingCfg, sourceBasePath)
- * Baut den routing-Block für einen Node aus routing-config.json.
- * Gibt null zurück wenn keine Regel greift (kein routing-Block im Output).
- * JSON-LD konform: keine null-Properties, nur vorhandene Werte.
- */
 function resolveShards(node, routingCfg, sourceBasePath) {
   if (!routingCfg || !routingCfg.rules) return null;
-
-  const rules      = routingCfg.rules;
-  const shardBase  = sourceBasePath + (routingCfg.shardBasePath  || 'shards/');
-  const fpBase     = sourceBasePath + (routingCfg.fingerprintBasePath || 'fingerprint-profiles/');
-  const aliasIndex = sourceBasePath + (routingCfg.aliasIndex || 'shards/alias-index.json');
-
-  const domain   = node.domain || '';
-  const aiMeta   = node.aiMetadata || null;
-  const aiCat    = aiMeta?.aiCategory || null;
-  const legalFws = aiMeta?.aiSystemData?.legal_framework || [];
-  const hasResid = !!(aiMeta?.aiSystemData?.data_residency);
-  const entryPts = aiMeta?.aiSystemData?.entry_points || [];
-  const hasAuth  = entryPts.some(ep => ep.auth_required === true);
-  const hasAnon  = entryPts.some(ep => ep.auth_required === false);
-
-  // Shards sammeln — dedupliziert nach file
-  const seen  = new Set();
+  const rules     = routingCfg.rules;
+  const shardBase = sourceBasePath + (routingCfg.shardBasePath || 'shards/');
+  const fpBase    = sourceBasePath + (routingCfg.fingerprintBasePath || 'fingerprint-profiles/');
+  const aliasIdx  = sourceBasePath + (routingCfg.aliasIndex || 'shards/alias-index.json');
+  const domain    = node.domain || '';
+  const aiMeta    = node.aiMetadata || null;
+  const aiCat     = aiMeta?.aiCategory || null;
+  const legalFws  = aiMeta?.aiSystemData?.legal_framework || [];
+  const hasResid  = !!(aiMeta?.aiSystemData?.data_residency);
+  const entryPts  = aiMeta?.aiSystemData?.entry_points || [];
+  const hasAuth   = entryPts.some(ep => ep.auth_required === true);
+  const hasAnon   = entryPts.some(ep => ep.auth_required === false);
+  const seen = new Set();
   const shards = [];
-
   function addShard(def) {
     if (!def || !def.file) return;
     if (seen.has(def.file)) return;
     seen.add(def.file);
-    shards.push({
-      role:     def.role,
-      file:     shardBase + def.file,
-      mappedTo: def.mappedTo
-    });
+    shards.push({ role: def.role, file: shardBase + def.file, mappedTo: def.mappedTo });
   }
-
-  // 1. Domain-Regel (Basis)
-  const domainRules = rules.domain?.[domain] || rules.domain?.['platform'] || null;
-  if (domainRules) domainRules.forEach(addShard);
-
-  // 2. Auth-Regeln
+  (rules.domain?.[domain] || []).forEach(addShard);
   if (hasAuth) (rules.auth?.auth_required_true  || []).forEach(addShard);
   if (hasAnon) (rules.auth?.auth_required_false || []).forEach(addShard);
-
-  // 3. Legal Framework → jurisdiction shards
-  for (const fw of legalFws) {
-    const fwRule = rules.legalFramework?.[fw];
-    if (fwRule) addShard(fwRule);
-  }
-
-  // 4. Data residency
+  for (const fw of legalFws) { const r = rules.legalFramework?.[fw]; if (r) addShard(r); }
   if (hasResid) (rules.dataResidency?.present || []).forEach(addShard);
-
-  // 5. AI Category
-  if (aiCat) {
-    const catRules = rules.aiCategory?.[aiCat];
-    if (catRules) catRules.forEach(addShard);
-  }
-
-  // Kein Shard gefunden → kein routing-Block (JSON-LD: property weglassen)
+  if (aiCat) (rules.aiCategory?.[aiCat] || []).forEach(addShard);
   if (!shards.length) return null;
-
-  // Fingerprint-Profil — nur wenn vorhanden
-  let fingerprintProfile = null;
-  const fpRules = rules.fingerprintProfile;
-  if (fpRules && domain) {
-    const domainFP = fpRules['domain_' + domain];
-    if (domainFP) {
-      const fpFile = aiCat ? (domainFP[aiCat] || domainFP['_default']) : domainFP['_default'];
-      if (fpFile) fingerprintProfile = fpBase + fpFile.replace('fingerprint-profiles/', '');
-    }
+  let fpProfile = null;
+  const fpRules = rules.fingerprintProfile?.['domain_' + domain];
+  if (fpRules) {
+    const fpFile = aiCat ? (fpRules[aiCat] || fpRules['_default']) : fpRules['_default'];
+    if (fpFile) fpProfile = fpBase + fpFile.replace('fingerprint-profiles/', '');
   }
-
-  // routing-Block zusammenbauen — keine null-Properties
-  const routing = {
-    sourceBasePath: sourceBasePath,
-    aliasIndex:     aliasIndex,
-    shards:         shards
-  };
-  if (fingerprintProfile) routing.fingerprintProfile = fingerprintProfile;
-
+  const routing = { sourceBasePath, aliasIndex: aliasIdx, shards };
+  if (fpProfile) routing.fingerprintProfile = fpProfile;
   return routing;
 }
 
@@ -641,15 +595,11 @@ function transform(){
   const prof    = cfg.profiles[activeProfile];
   const ns      = getActiveNS();
   const tsSlug  = ts.replace(/[-:.Z]/g,'').slice(0,15);
-  // sourceBasePath: aus State (vom Validator gesetzt) oder Fallback window.location
   const sourceBasePath = STATE.sourceBasePath ||
     (window.location.origin +
      window.location.pathname.substring(0, window.location.pathname.lastIndexOf('/') + 1));
-
-  // routing-config: aus Cache laden wenn vorhanden
-  const routingCfgRaw = (STATE.cache||{})['./routing-config.json'] ||
-                        (STATE.cache||{})['routing-config.json'] || null;
-  const ROUTING_CFG   = routingCfgRaw || null;
+  const ROUTING_CFG = (STATE.cache||{})['./routing-config.json'] ||
+                      (STATE.cache||{})['routing-config.json'] || null;
 
   const incSusp = document.getElementById('optSuspected').value==='include';
   const incDel  = document.getElementById('optDeleted').value==='audit';
@@ -763,9 +713,6 @@ function transform(){
       }
     } : {};
 
-    // routing-Block (v10.3: shard resolution)
-    const routing = resolveShards(n, ROUTING_CFG, sourceBasePath);
-
     // Fix 4: profile disclaimer per node
     const entry = {
       "@id":    nodeId(n.url),
@@ -781,7 +728,7 @@ function transform(){
       "profileDisclaimer": disclaimer['@id'],
       "governanceLineage": govLineage,
       ...aiBlock,
-      ...(routing ? { "routing": routing } : {})
+      ...((r_=>r_?{routing:r_}:{})( resolveShards(n, ROUTING_CFG, sourceBasePath) ))
     };
 
     if(n.status==='suspected'){

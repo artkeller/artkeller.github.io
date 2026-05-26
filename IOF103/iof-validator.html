@@ -1332,12 +1332,10 @@ function buildStateExport(dead) {
   }
 
   // sourceBasePath: canonical origin of this IOF instance.
-  // The any-analyzer uses this to resolve relative shard/profile paths.
-  // Falls back to window.location.origin+pathname (directory) if not set in config.
-  const rawBase = (CFG||DEFAULT_CFG).sourceBasePath || null;
-  const sourceBasePath = rawBase ||
-    (window.location.origin +
-     window.location.pathname.substring(0, window.location.pathname.lastIndexOf('/') + 1));
+  // Derived from window.location — any-analyzer uses this to resolve shard/profile paths.
+  const sourceBasePath =
+    window.location.origin +
+    window.location.pathname.substring(0, window.location.pathname.lastIndexOf('/') + 1);
 
   return {
     "specVersion":      "open-iof-state/1.2",
