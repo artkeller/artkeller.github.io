@@ -8,7 +8,7 @@
 
 ## Puristisches Web-Engineering
 
-Dieses Projekt demonstriert maximale Effizienz und volle Auditierbarkeit nach **ARTKELLER Standard**.
+Dieses Projekt demonstriert Effizienz und Auditierbarkeit nach **ARTKELLER Standard**.
 
 ### 🛠 Tech Stack
 - **Pure Vanilla JS** (Kein Framework, kein Overhead)
