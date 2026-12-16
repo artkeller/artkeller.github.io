@@ -1,0 +1,16 @@
+{
+ "name": "MCS4-Twin for the Waveshare ESP32-S3-Touch-LCD-2.8B",
+ "version": "P1V3R14",
+ "new_install_prompt_erase": true,
+ "builds": [
+  {
+   "chipFamily": "ESP32-S3",
+   "parts": [
+    {
+     "path": "mcs4_touch_28b_P1V3R14.bin",
+     "offset": 0
+    }
+   ]
+  }
+ ]
+}
